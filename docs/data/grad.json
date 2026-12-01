@@ -1,459 +1,5 @@
 [
  {
-  "id": "eth-cs",
-  "target": "core",
-  "university": "ETH Zurich",
-  "short": "ETH",
-  "program": "MSc Computer Science",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": "2026-11-01",
-  "deadlines": [
-   {
-    "label": "Only window for non-Swiss bachelor's (includes ESOP)",
-    "date": "2026-11-30",
-    "time": "11:59 in the MORNING, CET"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF",
-   "note": "No fee waivers"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "total_cost": {
-   "usd": 70000,
-   "low": null,
-   "high": null,
-   "length": "2 years",
-   "basis": "ETH's official budget for international students: CHF 28,100 a year (tuition CHF 4,380 + living CHF 22,100), x 2. With ESOP, tuition is waived and CHF 24,000 a year is covered, so close to $0."
-  },
-  "track": "master",
-  "letters_status": "Entered: Sabra, Bazzi. Emailed when you submit.",
-  "scholarships": [
-   {
-    "name": "ESOP (Excellence & Opportunity)",
-    "deadline": "2026-11-30",
-    "covers": "CHF 13,500/semester + tuition waiver (about 60 awards)",
-    "how": "Same window. Needs a thesis pre-proposal (max 500 words). Two PROFESSORS must submit signed letters on university letterhead, and it's your job to check they did. Top 10% of your cohort. About 60 awards; possible interview in February; decision end of March. Can't be combined with the CS Direct Doctorate."
-   }
-  ],
-  "language": "C1 proof by the deadline: TOEFL/IELTS/C1 Advanced, or a stamped Registrar letter that your bachelor's was COMPLETELY taught in English",
-  "gre": "Not asked for in anything I could read (ETH says only 'like GRE, if required')",
-  "requires": {
-   "letters": 2,
-   "letters_note": "In English, strongly prefer academics",
-   "gre": {
-    "status": "no",
-    "note": "Not stated as required; third-party sources say it isn't considered. Confirm in eApply."
-   },
-   "english": {
-    "status": "by-deadline",
-    "note": "Must be in by the deadline or the application is rejected and can't be fixed. A Registrar letter works only if ALL your bachelor's teaching was in English; a wrong one means direct rejection."
-   },
-   "statement": "Motivation letter, about 1 A4 page",
-   "extras": [
-    "ESOP only: master's thesis pre-proposal",
-    "Check the Computer Science subject prerequisites PDF and minimum-grade page"
-   ]
-  },
-  "url": "https://ethz.ch/en/studies/master/application/master-informatik.html",
-  "source": "official",
-  "verify": [
-   "app_fee"
-  ],
-  "notes": "ON THE FORM: choose 'Computer Science'. Second program, if you add one: 'Data Science MSc'. If it asks for a major: Machine Intelligence. 120 ECTS, 2 years. Majors: Machine Intelligence, Theoretical Computer Science, Data Management Systems, Secure and Reliable Systems, Visual and Interactive Computing. You can apply to two ETH programs (CHF 150 each, one motivation letter per program). Your likely gap: Formal Methods & Functional Programming. Late or incomplete applications are not processed.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "In English, strongly prefer academics"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Motivation letter, about 1 A4 page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English proof, in by the deadline",
-    "detail": "Must be in by the deadline or the application is rejected and can't be fixed. A Registrar letter works only if ALL your bachelor's teaching was in English; a wrong one means direct rejection."
-   },
-   {
-    "id": "extra0",
-    "label": "ESOP only: master's thesis pre-proposal",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Check the Computer Science subject prerequisites PDF and minimum-grade page",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CHF 150)",
-    "detail": "No fee waivers"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-11-30",
-  "status": "open"
- },
- {
-  "id": "eth-stats",
-  "university": "ETH Zurich",
-  "short": "ETH Statistics",
-  "program": "MSc Statistics",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "math",
-   "quant",
-   "ml"
-  ],
-  "opens": "2026-11-01",
-  "deadlines": [
-   {
-    "label": "Only window for non-Swiss bachelor's",
-    "date": "2026-11-30",
-    "time": "11:59 in the MORNING, CET"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF",
-   "note": "No fee waivers"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "scholarships": [
-   {
-    "name": "ESOP",
-    "deadline": "2026-11-30",
-    "covers": "CHF 13,500/semester + tuition waiver",
-    "how": "Same window"
-   }
-  ],
-  "language": "C1 proof by the deadline",
-  "gre": "REQUIRED for non-EU/EFTA bachelor's: expected Quant 165, Verbal 158, Analytical 4.0",
-  "requires": {
-   "letters": 2,
-   "letters_note": "In German or English",
-   "gre": {
-    "status": "recommended",
-    "note": "Required for your degree. Expected: Q165 (90%), V158 (80%), AW4.0 (80%). Very tight for this window."
-   },
-   "english": {
-    "status": "by-deadline",
-    "note": "Same rule as ETH CS."
-   },
-   "statement": "Motivation letter, about 1 A4 page",
-   "extras": [
-    "Course-content form proving the math and CS requirements"
-   ]
-  },
-  "url": "https://ethz.ch/en/studies/master/application/master-statistik.html",
-  "source": "official",
-  "verify": [],
-  "notes": "Light prerequisites (21 credits), but only feasible if you can get these GRE scores before 30 Nov.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "In German or English"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Motivation letter, about 1 A4 page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English proof, in by the deadline",
-    "detail": "Same rule as ETH CS."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (strongly recommended)",
-    "detail": "Required for your degree. Expected: Q165 (90%), V158 (80%), AW4.0 (80%). Very tight for this window."
-   },
-   {
-    "id": "extra0",
-    "label": "Course-content form proving the math and CS requirements",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CHF 150)",
-    "detail": "No fee waivers"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-11-30",
-  "status": "open"
- },
- {
-  "id": "eth-ds",
-  "target": "suggested",
-  "short": "ETH Data Science",
-  "why": "Best second ETH application if you want ML and statistics: same window, another CHF 150. Your likely gap: Numerical Methods.",
-  "university": "ETH Zurich",
-  "program": "MSc Data Science",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "ml",
-   "math"
-  ],
-  "opens": "2026-11-01",
-  "deadlines": [
-   {
-    "label": "Only window for non-Swiss bachelor's (includes ESOP)",
-    "date": "2026-11-30",
-    "time": "11:59 in the MORNING, CET"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF",
-   "note": "No fee waivers"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "scholarships": [
-   {
-    "name": "ESOP (Excellence & Opportunity)",
-    "deadline": "2026-11-30",
-    "covers": "CHF 13,500/semester + tuition waiver (about 60 awards)",
-    "how": "Same window; needs a thesis pre-proposal, max 500 words"
-   }
-  ],
-  "language": "C1 proof by the deadline: same rules as ETH CS",
-  "gre": "Not stated on the application page",
-  "requires": {
-   "letters": 2,
-   "letters_note": "In English, strongly prefer academics",
-   "gre": {
-    "status": "no",
-    "note": "Not stated on the application page. Confirm in eApply."
-   },
-   "english": {
-    "status": "by-deadline",
-    "note": "Same rule as ETH CS."
-   },
-   "statement": "Motivation letter for this specific program, about 1 A4 page",
-   "extras": [
-    "ESOP only: master's thesis pre-proposal, max 500 words"
-   ]
-  },
-  "url": "https://ethz.ch/en/studies/master/application/master-datascience.html",
-  "source": "official",
-  "verify": [],
-  "notes": "ON THE FORM: 'Data Science MSc'. 2 years. Expects 76 credits: Analysis, Linear Algebra, Numerical Methods, Probability & Statistics, Data Structures & Algorithms, Databases, Complexity Theory, Programming, plus data analysis and management. Admission impossible if more than 30 credits are missing.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "In English, strongly prefer academics"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Motivation letter for this specific program, about 1 A4 page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English proof, in by the deadline",
-    "detail": "Same rule as ETH CS."
-   },
-   {
-    "id": "extra0",
-    "label": "ESOP only: master's thesis pre-proposal, max 500 words",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CHF 150)",
-    "detail": "No fee waivers"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-11-30",
-  "status": "open"
- },
- {
-  "id": "eth-math",
-  "university": "ETH Zurich",
-  "short": "ETH Math",
-  "program": "MSc Mathematics / Applied Mathematics",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "math",
-   "research"
-  ],
-  "opens": "2026-11-01",
-  "deadlines": [
-   {
-    "label": "Only window for non-Swiss bachelor's",
-    "date": "2026-11-30",
-    "time": "11:59 in the MORNING, CET"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF",
-   "note": "No fee waivers"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "scholarships": [
-   {
-    "name": "ESOP",
-    "deadline": "2026-11-30",
-    "covers": "CHF 13,500/semester + tuition waiver",
-    "how": "Same window"
-   }
-  ],
-  "language": "C1 proof by the deadline",
-  "gre": "Not stated",
-  "requires": {
-   "letters": 2,
-   "letters_note": "Two letters",
-   "gre": {
-    "status": "no",
-    "note": "Not stated on the application page."
-   },
-   "english": {
-    "status": "by-deadline",
-    "note": "Same rule as ETH CS."
-   },
-   "statement": "Motivation letter naming likely courses, specialisation areas and project supervisors",
-   "extras": [
-    "Course-content form: topics across your whole degree"
-   ]
-  },
-  "url": "https://ethz.ch/en/studies/master/application/master-mathematik.html",
-  "source": "official",
-  "verify": [],
-  "notes": "Poor fit on your current transcript: expects 143 credits of math, including Topology, Measure & Integration and Numerical Analysis, and admission is impossible if more than 30 are missing.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "Two letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Motivation letter naming likely courses, specialisation areas and project supervisors",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English proof, in by the deadline",
-    "detail": "Same rule as ETH CS."
-   },
-   {
-    "id": "extra0",
-    "label": "Course-content form: topics across your whole degree",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CHF 150)",
-    "detail": "No fee waivers"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-11-30",
-  "status": "open"
- },
- {
   "id": "bu-ms",
   "target": "core",
   "university": "Boston University",
@@ -2832,7 +2378,7 @@
   "app_fee_usd": null,
   "tuition_year_usd": null,
   "next_deadline": "2026-12-15",
-  "status": "not_open_yet"
+  "status": "open"
  },
  {
   "id": "ubc-msc",
@@ -5190,7 +4736,7 @@
   "app_fee_usd": 0,
   "tuition_year_usd": 4500,
   "next_deadline": "2027-03-01",
-  "status": "not_open_yet"
+  "status": "open"
  },
  {
   "id": "ucl-ml",
@@ -5413,5 +4959,459 @@
   "tuition_year_usd": 13920,
   "next_deadline": "2027-05-31",
   "status": "not_open_yet"
+ },
+ {
+  "id": "eth-cs",
+  "target": "core",
+  "university": "ETH Zurich",
+  "short": "ETH",
+  "program": "MSc Computer Science",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": "2026-11-01",
+  "deadlines": [
+   {
+    "label": "Only window for non-Swiss bachelor's (includes ESOP)",
+    "date": "2026-11-30",
+    "time": "11:59 in the MORNING, CET"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF",
+   "note": "No fee waivers"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "total_cost": {
+   "usd": 70000,
+   "low": null,
+   "high": null,
+   "length": "2 years",
+   "basis": "ETH's official budget for international students: CHF 28,100 a year (tuition CHF 4,380 + living CHF 22,100), x 2. With ESOP, tuition is waived and CHF 24,000 a year is covered, so close to $0."
+  },
+  "track": "master",
+  "letters_status": "Entered: Sabra, Bazzi. Emailed when you submit.",
+  "scholarships": [
+   {
+    "name": "ESOP (Excellence & Opportunity)",
+    "deadline": "2026-11-30",
+    "covers": "CHF 13,500/semester + tuition waiver (about 60 awards)",
+    "how": "Same window. Needs a thesis pre-proposal (max 500 words). Two PROFESSORS must submit signed letters on university letterhead, and it's your job to check they did. Top 10% of your cohort. About 60 awards; possible interview in February; decision end of March. Can't be combined with the CS Direct Doctorate."
+   }
+  ],
+  "language": "C1 proof by the deadline: TOEFL/IELTS/C1 Advanced, or a stamped Registrar letter that your bachelor's was COMPLETELY taught in English",
+  "gre": "Not asked for in anything I could read (ETH says only 'like GRE, if required')",
+  "requires": {
+   "letters": 2,
+   "letters_note": "In English, strongly prefer academics",
+   "gre": {
+    "status": "no",
+    "note": "Not stated as required; third-party sources say it isn't considered. Confirm in eApply."
+   },
+   "english": {
+    "status": "by-deadline",
+    "note": "Must be in by the deadline or the application is rejected and can't be fixed. A Registrar letter works only if ALL your bachelor's teaching was in English; a wrong one means direct rejection."
+   },
+   "statement": "Motivation letter, about 1 A4 page",
+   "extras": [
+    "ESOP only: master's thesis pre-proposal",
+    "Check the Computer Science subject prerequisites PDF and minimum-grade page"
+   ]
+  },
+  "url": "https://ethz.ch/en/studies/master/application/master-informatik.html",
+  "source": "official",
+  "verify": [
+   "app_fee"
+  ],
+  "notes": "ON THE FORM: choose 'Computer Science'. Second program, if you add one: 'Data Science MSc'. If it asks for a major: Machine Intelligence. 120 ECTS, 2 years. Majors: Machine Intelligence, Theoretical Computer Science, Data Management Systems, Secure and Reliable Systems, Visual and Interactive Computing. You can apply to two ETH programs (CHF 150 each, one motivation letter per program). Your likely gap: Formal Methods & Functional Programming. Late or incomplete applications are not processed.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "In English, strongly prefer academics"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Motivation letter, about 1 A4 page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English proof, in by the deadline",
+    "detail": "Must be in by the deadline or the application is rejected and can't be fixed. A Registrar letter works only if ALL your bachelor's teaching was in English; a wrong one means direct rejection."
+   },
+   {
+    "id": "extra0",
+    "label": "ESOP only: master's thesis pre-proposal",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Check the Computer Science subject prerequisites PDF and minimum-grade page",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CHF 150)",
+    "detail": "No fee waivers"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "eth-stats",
+  "university": "ETH Zurich",
+  "short": "ETH Statistics",
+  "program": "MSc Statistics",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "math",
+   "quant",
+   "ml"
+  ],
+  "opens": "2026-11-01",
+  "deadlines": [
+   {
+    "label": "Only window for non-Swiss bachelor's",
+    "date": "2026-11-30",
+    "time": "11:59 in the MORNING, CET"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF",
+   "note": "No fee waivers"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "scholarships": [
+   {
+    "name": "ESOP",
+    "deadline": "2026-11-30",
+    "covers": "CHF 13,500/semester + tuition waiver",
+    "how": "Same window"
+   }
+  ],
+  "language": "C1 proof by the deadline",
+  "gre": "REQUIRED for non-EU/EFTA bachelor's: expected Quant 165, Verbal 158, Analytical 4.0",
+  "requires": {
+   "letters": 2,
+   "letters_note": "In German or English",
+   "gre": {
+    "status": "recommended",
+    "note": "Required for your degree. Expected: Q165 (90%), V158 (80%), AW4.0 (80%). Very tight for this window."
+   },
+   "english": {
+    "status": "by-deadline",
+    "note": "Same rule as ETH CS."
+   },
+   "statement": "Motivation letter, about 1 A4 page",
+   "extras": [
+    "Course-content form proving the math and CS requirements"
+   ]
+  },
+  "url": "https://ethz.ch/en/studies/master/application/master-statistik.html",
+  "source": "official",
+  "verify": [],
+  "notes": "Light prerequisites (21 credits), but only feasible if you can get these GRE scores before 30 Nov.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "In German or English"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Motivation letter, about 1 A4 page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English proof, in by the deadline",
+    "detail": "Same rule as ETH CS."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (strongly recommended)",
+    "detail": "Required for your degree. Expected: Q165 (90%), V158 (80%), AW4.0 (80%). Very tight for this window."
+   },
+   {
+    "id": "extra0",
+    "label": "Course-content form proving the math and CS requirements",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CHF 150)",
+    "detail": "No fee waivers"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "eth-ds",
+  "target": "suggested",
+  "short": "ETH Data Science",
+  "why": "Best second ETH application if you want ML and statistics: same window, another CHF 150. Your likely gap: Numerical Methods.",
+  "university": "ETH Zurich",
+  "program": "MSc Data Science",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "ml",
+   "math"
+  ],
+  "opens": "2026-11-01",
+  "deadlines": [
+   {
+    "label": "Only window for non-Swiss bachelor's (includes ESOP)",
+    "date": "2026-11-30",
+    "time": "11:59 in the MORNING, CET"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF",
+   "note": "No fee waivers"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "scholarships": [
+   {
+    "name": "ESOP (Excellence & Opportunity)",
+    "deadline": "2026-11-30",
+    "covers": "CHF 13,500/semester + tuition waiver (about 60 awards)",
+    "how": "Same window; needs a thesis pre-proposal, max 500 words"
+   }
+  ],
+  "language": "C1 proof by the deadline: same rules as ETH CS",
+  "gre": "Not stated on the application page",
+  "requires": {
+   "letters": 2,
+   "letters_note": "In English, strongly prefer academics",
+   "gre": {
+    "status": "no",
+    "note": "Not stated on the application page. Confirm in eApply."
+   },
+   "english": {
+    "status": "by-deadline",
+    "note": "Same rule as ETH CS."
+   },
+   "statement": "Motivation letter for this specific program, about 1 A4 page",
+   "extras": [
+    "ESOP only: master's thesis pre-proposal, max 500 words"
+   ]
+  },
+  "url": "https://ethz.ch/en/studies/master/application/master-datascience.html",
+  "source": "official",
+  "verify": [],
+  "notes": "ON THE FORM: 'Data Science MSc'. 2 years. Expects 76 credits: Analysis, Linear Algebra, Numerical Methods, Probability & Statistics, Data Structures & Algorithms, Databases, Complexity Theory, Programming, plus data analysis and management. Admission impossible if more than 30 credits are missing.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "In English, strongly prefer academics"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Motivation letter for this specific program, about 1 A4 page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English proof, in by the deadline",
+    "detail": "Same rule as ETH CS."
+   },
+   {
+    "id": "extra0",
+    "label": "ESOP only: master's thesis pre-proposal, max 500 words",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CHF 150)",
+    "detail": "No fee waivers"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "eth-math",
+  "university": "ETH Zurich",
+  "short": "ETH Math",
+  "program": "MSc Mathematics / Applied Mathematics",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "math",
+   "research"
+  ],
+  "opens": "2026-11-01",
+  "deadlines": [
+   {
+    "label": "Only window for non-Swiss bachelor's",
+    "date": "2026-11-30",
+    "time": "11:59 in the MORNING, CET"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF",
+   "note": "No fee waivers"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "scholarships": [
+   {
+    "name": "ESOP",
+    "deadline": "2026-11-30",
+    "covers": "CHF 13,500/semester + tuition waiver",
+    "how": "Same window"
+   }
+  ],
+  "language": "C1 proof by the deadline",
+  "gre": "Not stated",
+  "requires": {
+   "letters": 2,
+   "letters_note": "Two letters",
+   "gre": {
+    "status": "no",
+    "note": "Not stated on the application page."
+   },
+   "english": {
+    "status": "by-deadline",
+    "note": "Same rule as ETH CS."
+   },
+   "statement": "Motivation letter naming likely courses, specialisation areas and project supervisors",
+   "extras": [
+    "Course-content form: topics across your whole degree"
+   ]
+  },
+  "url": "https://ethz.ch/en/studies/master/application/master-mathematik.html",
+  "source": "official",
+  "verify": [],
+  "notes": "Poor fit on your current transcript: expects 143 credits of math, including Topology, Measure & Integration and Numerical Analysis, and admission is impossible if more than 30 are missing.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "Two letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Motivation letter naming likely courses, specialisation areas and project supervisors",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English proof, in by the deadline",
+    "detail": "Same rule as ETH CS."
+   },
+   {
+    "id": "extra0",
+    "label": "Course-content form: topics across your whole degree",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CHF 150)",
+    "detail": "No fee waivers"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
  }
 ]
