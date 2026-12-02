@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "b9bf9fb64dc8f28bd7f0ad44e7b488d940bb60e1ea5393a2710817d54ca91bfe",
+   "hash": "c3192f8b5376530cd7b6e5115c3a31f696b418c2d6d47a172587f35a1247fce0",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
+    "Data Science Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
     "Quantitative Research Intern",
@@ -63,11 +63,13 @@
    "status": "ok"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
-   "hash": "928eb1cc5f6a3b2adc556ea8e0161bccd7317545ca8f6ee587f98cb41fa6b846",
+   "hash": "ebc0b4710b72b7b673eee878f57982906497540fadfae9e84c4594e490ddbb28",
    "lines": [
     "Search Jobs - United Kingdom, Students: Internships - Jobs at Apple (UK)",
     "View all teams Students : Internships",
     "Students : Internships",
+    "Intern - Adaptive Modeling Speech",
+    "Share Intern - Adaptive Modeling Speech 200697450-1251",
     "Software Engineering Intern, App Intelligence Experience",
     "Share Software Engineering Intern, App Intelligence Experience 200696199-1251",
     "As an intern, you will take one of those problems and, with a mentor on the team, build a working prototype of how we could solve it. We prototype in real builds of the OS rather than mockups, so what you make runs on a devic...",
@@ -176,10 +178,10 @@
    "status": "ok"
   },
   "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines": {
-   "hash": "cba16405e28405d62a002d9320e7d7524de1f3019282eb1692a3c1fed7002dec",
+   "hash": "f50a7cc9065729e05537020833e3e1a586454287fa212edfbffa102817f7c56f",
    "lines": [
     "Key Dates for KAUST Admissions Timeline (2026-2027)",
-    "Applications for Spring 2027 entry are now open.",
+    "Applications for Fall 2027 entry are now open.",
     "Spring 2027 Admission",
     "Spring 2027 admission is only open to PhD applicants.",
     "Round 1 application deadline 27 September 2026",
@@ -192,7 +194,7 @@
     "Round 2 decisions released 25 February 2027",
     "Fall semester starts 29 August 2027"
    ],
-   "status": "error"
+   "status": "ok"
   },
   "https://mbzuai.ac.ae/study/admission-process": {
    "status": "blocked"
@@ -339,5 +341,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-01"
+ "last_digest": "2026-12-02"
 }

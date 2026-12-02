@@ -1,963 +1,5 @@
 [
  {
-  "id": "bu-ms",
-  "target": "core",
-  "university": "Boston University",
-  "short": "BU",
-  "program": "PhD Computer Science (switched from MS AI in the same application)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "CS PhD deadline",
-    "date": "2026-12-01"
-   }
-  ],
-  "app_fee": {
-   "amount": 95,
-   "currency": "USD",
-   "note": "Fee waiver link on the admissions page"
-  },
-  "tuition": null,
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5 years",
-   "basis": "BU PhD offers guarantee five years: full tuition, fees, basic health insurance and a stipend."
-  },
-  "track": "phd",
-  "letters_status": "Requested: Bazzi, Issa. Submitted: Mohanna (written for MS AI, carries over).",
-  "scholarships": [
-   {
-    "name": "BU CS merit scholarship",
-    "deadline": null,
-    "covers": "$5,000-$30,000",
-    "how": "Automatic for admitted full-time students; BU encourages applying early. Keep a 3.0 GPA."
-   }
-  ],
-  "language": "Not stated on the CS page: BU Engineering asks for TOEFL 90 or IELTS 7.0",
-  "gre": "Not required",
-  "requires": {
-   "letters": 2,
-   "letters_note": "Two recommendation letters",
-   "gre": {
-    "status": "optional",
-    "note": "BU doesn't require it. Admits who sent one averaged 80th percentile Quant, 60th Verbal."
-   },
-   "english": {
-    "status": "test",
-    "note": "Not stated on the CS admissions page. Confirm with BU."
-   },
-   "statement": "Personal statement",
-   "extras": []
-  },
-  "url": "https://www.bu.edu/cs/masters/ms-admissions/on-campus-admissions/",
-  "source": "official",
-  "verify": [
-   "deadlines",
-   "english",
-   "tuition"
-  ],
-  "notes": "ON THE FORM: recommended 'MS in Artificial Intelligence'. Ask BU if its merit awards cover AI as well as 'MS in Computer Science'. Apply early for scholarship money, not at the deadline. Other BU options: MS Data Science (priority 1 Feb, about $74,000 total, scholarships around $10,000) and Engineering master's (priority 15 Jan).",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "Two recommendation letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Personal statement",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Not stated on the CS admissions page. Confirm with BU."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "BU doesn't require it. Admits who sent one averaged 80th percentile Quant, 60th Verbal."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 95)",
-    "detail": "Fee waiver link on the admissions page"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 95,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "cmu-mscf",
-  "target": "suggested",
-  "short": "CMU Quant Finance",
-  "why": "Your strongest quant option in the US: every admit is considered for a merit scholarship. Needs a GRE or GMAT.",
-  "university": "Carnegie Mellon",
-  "program": "MS Computational Finance (MSCF)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "quant",
-   "math"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "Round 1 (decisions 26 Feb)",
-    "date": "2026-12-01"
-   },
-   {
-    "label": "Round 2",
-    "date": "2027-03-01"
-   }
-  ],
-  "app_fee": {
-   "amount": 125,
-   "currency": "USD"
-  },
-  "tuition": null,
-  "scholarships": [
-   {
-    "name": "MSCF Merit Scholarship",
-    "deadline": null,
-    "covers": "Amount not stated",
-    "how": "Automatic for every admitted student"
-   }
-  ],
-  "language": "Required unless your bachelor's was taught solely in English for 2+ years",
-  "gre": "REQUIRED: GRE or GMAT",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters",
-   "gre": {
-    "status": "recommended",
-    "note": "An official GRE or GMAT score is required."
-   },
-   "english": {
-    "status": "letter-or-test",
-    "note": "Exempt if the sole language of instruction of your bachelor's was English for two or more years."
-   },
-   "statement": "Check the application",
-   "extras": [
-    "Interview by invitation"
-   ]
-  },
-  "url": "https://www.cmu.edu/mscf/admissions",
-  "source": "official",
-  "verify": [
-   "tuition",
-   "statement"
-  ],
-  "notes": "886 applicants last class. Round 2 (1 Mar) gives you time to take the GRE.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Check the application",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English: AUB letter or test",
-    "detail": "Exempt if the sole language of instruction of your bachelor's was English for two or more years."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (strongly recommended)",
-    "detail": "An official GRE or GMAT score is required."
-   },
-   {
-    "id": "extra0",
-    "label": "Interview by invitation",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 125)",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 125,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "mit-eecs-phd",
-  "target": "suggested",
-  "short": "MIT EECS PhD",
-  "why": "PhD only, fully funded, and Fadel Adib's group admits through it. Name him as a preferred reader. Due 1 Dec.",
-  "university": "MIT",
-  "program": "PhD, Electrical Engineering & Computer Science (master's earned along the way)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-01"
-   }
-  ],
-  "app_fee": {
-   "amount": 90,
-   "currency": "USD",
-   "note": "Waiver route via MIT's graduate office"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Fully funded, assuming satisfactory progress"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5-6 years",
-   "basis": "Fully funded (tuition, stipend, insurance) with satisfactory progress."
-  },
-  "scholarships": [],
-  "language": "IELTS 7 / TOEFL 100 / Duolingo 130",
-  "gre": "Not used",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters",
-   "gre": {
-    "status": "no",
-    "note": "MIT EECS doesn't use GRE scores."
-   },
-   "english": {
-    "status": "test",
-    "note": "IELTS 7, TOEFL 100 or Duolingo 130."
-   },
-   "statement": "Two essays: research activities and goals; academic and intellectual journey",
-   "extras": [
-    "Choose preferred readers, such as Prof. Adib"
-   ]
-  },
-  "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
-  "source": "official",
-  "verify": [],
-  "notes": "No standalone master's. Faculty won't discuss funding or supervision with anyone not yet admitted. Bachelor's must be finished by registration.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Two essays: research activities and goals; academic and intellectual journey",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "IELTS 7, TOEFL 100 or Duolingo 130."
-   },
-   {
-    "id": "extra0",
-    "label": "Choose preferred readers, such as Prof. Adib",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 90)",
-    "detail": "Waiver route via MIT's graduate office"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 90,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "toronto-msc",
-  "target": "suggested",
-  "short": "Toronto MSc",
-  "why": "Funded research master's in a top ML department. Due 1 Dec.",
-  "university": "University of Toronto",
-  "program": "MSc Computer Science (research stream)",
-  "country": "Canada",
-  "region": "CA",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-01"
-   }
-  ],
-  "app_fee": {
-   "amount": 135,
-   "currency": "CAD",
-   "note": "Non-refundable"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "CAD",
-   "per": "year",
-   "note": "Funding package for every full-time research-stream student, guaranteed 16 months. International tuition is about CAD 36,700."
-  },
-  "scholarships": [
-   {
-    "name": "Toronto research funding package",
-    "deadline": "2026-12-01",
-    "covers": "Enhanced package in 2026-27: CAD 39,500 take-home after tuition",
-    "how": "Comes with admission. Fall 2027 figures aren't out."
-   },
-   {
-    "name": "Vector Scholarship in AI",
-    "deadline": null,
-    "covers": "CAD 21,000",
-    "how": "Department nominates you, by late Feb 2027"
-   }
-  ],
-  "language": "Test, unless your degree was uniformly taught in English",
-  "gre": "Page doesn't require it",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three reference letters",
-   "gre": {
-    "status": "check",
-    "note": "The page doesn't list it as required."
-   },
-   "english": {
-    "status": "letter-or-test",
-    "note": "Toronto may ask for a letter confirming your degree was taught in English."
-   },
-   "extras": [
-    "No need to wait for a professor's reply before applying"
-   ]
-  },
-  "url": "https://web.cs.toronto.edu/graduate/how-to-apply",
-  "source": "official",
-  "verify": [
-   "opens"
-  ],
-  "notes": "Funding figures are for 2026-27. OGS-VISA, for international students, goes through the department by 15 Mar 2027.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three reference letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "English: AUB letter or test",
-    "detail": "Toronto may ask for a letter confirming your degree was taught in English."
-   },
-   {
-    "id": "gre",
-    "label": "Check whether the GRE is required",
-    "detail": "The page doesn't list it as required."
-   },
-   {
-    "id": "extra0",
-    "label": "No need to wait for a professor's reply before applying",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CAD 135)",
-    "detail": "Non-refundable"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 135,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "waterloo-mmath",
-  "target": "suggested",
-  "short": "Waterloo",
-  "why": "Every full-time MMath student gets a funding package. Thesis-based. Due 1 Dec.",
-  "university": "University of Waterloo",
-  "program": "MMath Computer Science (thesis)",
-  "country": "Canada",
-  "region": "CA",
-  "fields": [
-   "cs",
-   "ml",
-   "math",
-   "research"
-  ],
-  "opens": "2026-09-01",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-01"
-   }
-  ],
-  "scholarships": [
-   {
-    "name": "Waterloo funding package",
-    "deadline": "2026-12-01",
-    "covers": "Amount varies by status",
-    "how": "Comes with admission"
-   },
-   {
-    "name": "Vector Scholarship in AI",
-    "deadline": null,
-    "covers": "CAD 21,000",
-    "how": "Your program nominates you"
-   }
-  ],
-  "language": "Test required: an AUB English letter doesn't count",
-  "gre": "Not required",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters of reference",
-   "gre": {
-    "status": "no",
-    "note": "Not required for any CS graduate program."
-   },
-   "english": {
-    "status": "test",
-    "note": "A university letter on English instruction doesn't count, and TOEFL MyBest isn't accepted."
-   },
-   "extras": [
-    "You need a supervisor to be accepted, though not to apply: contact faculty"
-   ]
-  },
-  "url": "https://cs.uwaterloo.ca/future-graduate-students/applying-admissions",
-  "source": "official",
-  "verify": [
-   "opens",
-   "app_fee"
-  ],
-  "notes": "Every full-time MMath student gets a funding package, but the amounts vary and aren't published. CS programs want at least 78%, so check how AUB's 4.3 scale converts.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters of reference"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "A university letter on English instruction doesn't count, and TOEFL MyBest isn't accepted."
-   },
-   {
-    "id": "extra0",
-    "label": "You need a supervisor to be accepted, though not to apply: contact faculty",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "mila-msc",
-  "target": "suggested",
-  "short": "Mila",
-  "why": "Montreal's deep-learning institute, and a direct route to LLM research. Requests due 1 Dec.",
-  "university": "Mila (McGill, Université de Montréal, Polytechnique, HEC)",
-  "program": "Research MSc through a partner university (supervision request)",
-  "country": "Canada",
-  "region": "CA",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Mila supervision request",
-    "date": "2026-12-01"
-   }
-  ],
-  "scholarships": [],
-  "language": "Set by the university you enroll in",
-  "gre": "Set by the university you enroll in",
-  "requires": {
-   "letters_note": "Set by Mila's request form and the university",
-   "gre": {
-    "status": "check",
-    "note": "Depends on the university."
-   },
-   "english": {
-    "status": "check",
-    "note": "Depends on the university."
-   },
-   "statement": "Mila supervision request form",
-   "extras": [
-    "Choose professors whose work you know",
-    "Check if you must also apply directly to the partner university, and by when"
-   ]
-  },
-  "url": "https://mila.quebec/en/prospective-students/research-masters-and-phd",
-  "source": "official",
-  "verify": [
-   "opens",
-   "app_fee",
-   "tuition"
-  ],
-  "notes": "Mila doesn't grant degrees or state funding for internationals. McGill says thesis master's students are typically funded by their supervisor, and supervisor capacity in ML is limited.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Set by Mila's request form and the university"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Mila supervision request form",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "Check the English requirement",
-    "detail": "Depends on the university."
-   },
-   {
-    "id": "gre",
-    "label": "Check whether the GRE is required",
-    "detail": "Depends on the university."
-   },
-   {
-    "id": "extra0",
-    "label": "Choose professors whose work you know",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Check if you must also apply directly to the partner university, and by when",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "mit-orc",
-  "target": "suggested",
-  "short": "MIT ORC",
-  "why": "MIT master's in optimization, statistics and ML theory. Separate from EECS. Due 1 Dec.",
-  "university": "MIT Operations Research Center",
-  "program": "SM, Operations Research",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "math",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline (year not printed)",
-    "date": "2026-12-01"
-   }
-  ],
-  "app_fee": {
-   "amount": 90,
-   "currency": "USD"
-  },
-  "scholarships": [],
-  "language": "Official English test required. AUB isn't on the exempt list.",
-  "gre": "Optional",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters",
-   "gre": {
-    "status": "optional",
-    "note": "This test is optional."
-   },
-   "english": {
-    "status": "test",
-    "note": "All international applicants, with exemptions only for degrees from listed English-speaking countries."
-   },
-   "extras": []
-  },
-  "url": "https://orc.mit.edu/academics/admissions/",
-  "source": "official",
-  "verify": [
-   "deadlines",
-   "tuition",
-   "opens"
-  ],
-  "notes": "The admissions page doesn't state funding for internationals. Ask ORC before counting on it.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "All international applicants, with exemptions only for degrees from listed English-speaking countries."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "This test is optional."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 90)",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 90,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "harvard-ds",
-  "university": "Harvard University",
-  "program": "SM Data Science",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "math",
-   "ml"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-01"
-   }
-  ],
-  "scholarships": [],
-  "language": "Test unless your bachelor's was taught in English: confirm for AUB",
-  "gre": "Optional",
-  "url": "https://seas.harvard.edu/masters-data-science/how-apply",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "tuition",
-   "opens"
-  ],
-  "notes": "Three letters. No SEAS financial aid for master's students, and only a few second-years become paid Teaching Fellows.",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "tud-cs",
-  "university": "TU Delft",
-  "program": "MSc Computer Science",
-  "country": "Netherlands",
-  "region": "EU",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": "2026-10-01",
-  "deadlines": [
-   {
-    "label": "Van Effen scholarship deadline",
-    "date": "2026-12-01",
-    "time": "23:59 CET"
-   },
-   {
-    "label": "Non-EU application deadline (typical)",
-    "date": "2027-01-15",
-    "estimate": true
-   }
-  ],
-  "app_fee": {
-   "amount": 100,
-   "currency": "EUR"
-  },
-  "tuition": {
-   "amount": 25000,
-   "currency": "EUR",
-   "per": "year",
-   "note": "approximate non-EU institutional fee"
-  },
-  "scholarships": [
-   {
-    "name": "Justus & Louise van Effen Excellence",
-    "deadline": "2026-12-01",
-    "covers": "Full tuition + living allowance (24 months)",
-    "how": "Complete the MSc application + scholarship form + 1 reference letter by Dec 1"
-   }
-  ],
-  "language": "IELTS 6.5 / TOEFL 90",
-  "gre": "Not required",
-  "url": "https://tudelft.nl/en/education/practical-matters/scholarships",
-  "source": "aggregator",
-  "verify": [
-   "app_fee",
-   "tuition",
-   "deadlines"
-  ],
-  "app_fee_usd": 116,
-  "tuition_year_usd": 29000,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
-  "id": "kaust-ms",
-  "target": "suggested",
-  "short": "KAUST",
-  "why": "Fully funded and free to apply. Round 2 closes 3 Jan. A strong financial backstop.",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Not re-checked: confirm on the program page",
-   "gre": {
-    "status": "no",
-    "note": "Not re-checked: confirm."
-   },
-   "english": {
-    "status": "test",
-    "note": "Not re-checked: confirm."
-   },
-   "statement": "Check the program page",
-   "extras": []
-  },
-  "university": "KAUST (Saudi Arabia)",
-  "program": "MS Computer Science / Applied Math & Computational Science",
-  "country": "Saudi Arabia",
-  "region": "GULF",
-  "fields": [
-   "cs",
-   "ml",
-   "math",
-   "research"
-  ],
-  "opens": "2026-08-01",
-  "deadlines": [
-   {
-    "label": "Round 1 / priority (check)",
-    "date": "2026-12-01",
-    "estimate": true
-   },
-   {
-    "label": "Round 2",
-    "date": "2027-01-03"
-   }
-  ],
-  "app_fee": {
-   "amount": 0,
-   "currency": "USD"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Fully funded"
-  },
-  "scholarships": [
-   {
-    "name": "KAUST Fellowship",
-    "deadline": "2027-01-03",
-    "covers": "Tuition + $20–30k/yr stipend + housing + insurance + laptop",
-    "how": "Automatic with admission"
-   }
-  ],
-  "language": "TOEFL/IELTS required",
-  "gre": "Not required (recommended)",
-  "docs": [
-   "transcripts",
-   "CV",
-   "Statement of Purpose",
-   "3 referees",
-   "English test",
-   "passport"
-  ],
-  "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
-  "source": "aggregator",
-  "verify": [
-   "deadlines"
-  ],
-  "notes": "Free to apply. Pairs well with the KAUST VSRP summer research internship.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Not re-checked: confirm on the program page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Check the program page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Not re-checked: confirm."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from third-party listings: confirm on the program page",
-  "app_fee_usd": 0,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-01",
-  "status": "open"
- },
- {
   "id": "cam-acs",
   "target": "suggested",
   "university": "University of Cambridge",
@@ -3063,6 +2105,119 @@
   "status": "open"
  },
  {
+  "id": "kaust-ms",
+  "target": "suggested",
+  "short": "KAUST",
+  "why": "Fully funded and free to apply. Round 2 closes 3 Jan. A strong financial backstop.",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Not re-checked: confirm on the program page",
+   "gre": {
+    "status": "no",
+    "note": "Not re-checked: confirm."
+   },
+   "english": {
+    "status": "test",
+    "note": "Not re-checked: confirm."
+   },
+   "statement": "Check the program page",
+   "extras": []
+  },
+  "university": "KAUST (Saudi Arabia)",
+  "program": "MS Computer Science / Applied Math & Computational Science",
+  "country": "Saudi Arabia",
+  "region": "GULF",
+  "fields": [
+   "cs",
+   "ml",
+   "math",
+   "research"
+  ],
+  "opens": "2026-08-01",
+  "deadlines": [
+   {
+    "label": "Round 1 / priority (check)",
+    "date": "2026-12-01",
+    "estimate": true
+   },
+   {
+    "label": "Round 2",
+    "date": "2027-01-03"
+   }
+  ],
+  "app_fee": {
+   "amount": 0,
+   "currency": "USD"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Fully funded"
+  },
+  "scholarships": [
+   {
+    "name": "KAUST Fellowship",
+    "deadline": "2027-01-03",
+    "covers": "Tuition + $20–30k/yr stipend + housing + insurance + laptop",
+    "how": "Automatic with admission"
+   }
+  ],
+  "language": "TOEFL/IELTS required",
+  "gre": "Not required (recommended)",
+  "docs": [
+   "transcripts",
+   "CV",
+   "Statement of Purpose",
+   "3 referees",
+   "English test",
+   "passport"
+  ],
+  "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+  "source": "aggregator",
+  "verify": [
+   "deadlines"
+  ],
+  "notes": "Free to apply. Pairs well with the KAUST VSRP summer research internship.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Not re-checked: confirm on the program page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Check the program page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Not re-checked: confirm."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from third-party listings: confirm on the program page",
+  "app_fee_usd": 0,
+  "tuition_year_usd": 0,
+  "next_deadline": "2027-01-03",
+  "status": "open"
+ },
+ {
   "id": "mit-mfin",
   "target": "suggested",
   "short": "MIT Finance",
@@ -4287,6 +3442,61 @@
   "status": "open"
  },
  {
+  "id": "tud-cs",
+  "university": "TU Delft",
+  "program": "MSc Computer Science",
+  "country": "Netherlands",
+  "region": "EU",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": "2026-10-01",
+  "deadlines": [
+   {
+    "label": "Van Effen scholarship deadline",
+    "date": "2026-12-01",
+    "time": "23:59 CET"
+   },
+   {
+    "label": "Non-EU application deadline (typical)",
+    "date": "2027-01-15",
+    "estimate": true
+   }
+  ],
+  "app_fee": {
+   "amount": 100,
+   "currency": "EUR"
+  },
+  "tuition": {
+   "amount": 25000,
+   "currency": "EUR",
+   "per": "year",
+   "note": "approximate non-EU institutional fee"
+  },
+  "scholarships": [
+   {
+    "name": "Justus & Louise van Effen Excellence",
+    "deadline": "2026-12-01",
+    "covers": "Full tuition + living allowance (24 months)",
+    "how": "Complete the MSc application + scholarship form + 1 reference letter by Dec 1"
+   }
+  ],
+  "language": "IELTS 6.5 / TOEFL 90",
+  "gre": "Not required",
+  "url": "https://tudelft.nl/en/education/practical-matters/scholarships",
+  "source": "aggregator",
+  "verify": [
+   "app_fee",
+   "tuition",
+   "deadlines"
+  ],
+  "app_fee_usd": 116,
+  "tuition_year_usd": 29000,
+  "next_deadline": "2027-01-15",
+  "status": "open"
+ },
+ {
   "id": "uva-ai",
   "university": "University of Amsterdam",
   "program": "MSc Artificial Intelligence",
@@ -4683,6 +3893,121 @@
   "app_fee_usd": null,
   "tuition_year_usd": null,
   "next_deadline": "2027-02-01",
+  "status": "open"
+ },
+ {
+  "id": "cmu-mscf",
+  "target": "suggested",
+  "short": "CMU Quant Finance",
+  "why": "Your strongest quant option in the US: every admit is considered for a merit scholarship. Needs a GRE or GMAT.",
+  "university": "Carnegie Mellon",
+  "program": "MS Computational Finance (MSCF)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "quant",
+   "math"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "Round 1 (decisions 26 Feb)",
+    "date": "2026-12-01"
+   },
+   {
+    "label": "Round 2",
+    "date": "2027-03-01"
+   }
+  ],
+  "app_fee": {
+   "amount": 125,
+   "currency": "USD"
+  },
+  "tuition": null,
+  "scholarships": [
+   {
+    "name": "MSCF Merit Scholarship",
+    "deadline": null,
+    "covers": "Amount not stated",
+    "how": "Automatic for every admitted student"
+   }
+  ],
+  "language": "Required unless your bachelor's was taught solely in English for 2+ years",
+  "gre": "REQUIRED: GRE or GMAT",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters",
+   "gre": {
+    "status": "recommended",
+    "note": "An official GRE or GMAT score is required."
+   },
+   "english": {
+    "status": "letter-or-test",
+    "note": "Exempt if the sole language of instruction of your bachelor's was English for two or more years."
+   },
+   "statement": "Check the application",
+   "extras": [
+    "Interview by invitation"
+   ]
+  },
+  "url": "https://www.cmu.edu/mscf/admissions",
+  "source": "official",
+  "verify": [
+   "tuition",
+   "statement"
+  ],
+  "notes": "886 applicants last class. Round 2 (1 Mar) gives you time to take the GRE.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Check the application",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English: AUB letter or test",
+    "detail": "Exempt if the sole language of instruction of your bachelor's was English for two or more years."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (strongly recommended)",
+    "detail": "An official GRE or GMAT score is required."
+   },
+   {
+    "id": "extra0",
+    "label": "Interview by invitation",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 125)",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 125,
+  "tuition_year_usd": null,
+  "next_deadline": "2027-03-01",
   "status": "open"
  },
  {
@@ -5195,6 +4520,681 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": 188,
   "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "bu-ms",
+  "target": "core",
+  "university": "Boston University",
+  "short": "BU",
+  "program": "PhD Computer Science (switched from MS AI in the same application)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "CS PhD deadline",
+    "date": "2026-12-01"
+   }
+  ],
+  "app_fee": {
+   "amount": 95,
+   "currency": "USD",
+   "note": "Fee waiver link on the admissions page"
+  },
+  "tuition": null,
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5 years",
+   "basis": "BU PhD offers guarantee five years: full tuition, fees, basic health insurance and a stipend."
+  },
+  "track": "phd",
+  "letters_status": "Requested: Bazzi, Issa. Submitted: Mohanna (written for MS AI, carries over).",
+  "scholarships": [
+   {
+    "name": "BU CS merit scholarship",
+    "deadline": null,
+    "covers": "$5,000-$30,000",
+    "how": "Automatic for admitted full-time students; BU encourages applying early. Keep a 3.0 GPA."
+   }
+  ],
+  "language": "Not stated on the CS page: BU Engineering asks for TOEFL 90 or IELTS 7.0",
+  "gre": "Not required",
+  "requires": {
+   "letters": 2,
+   "letters_note": "Two recommendation letters",
+   "gre": {
+    "status": "optional",
+    "note": "BU doesn't require it. Admits who sent one averaged 80th percentile Quant, 60th Verbal."
+   },
+   "english": {
+    "status": "test",
+    "note": "Not stated on the CS admissions page. Confirm with BU."
+   },
+   "statement": "Personal statement",
+   "extras": []
+  },
+  "url": "https://www.bu.edu/cs/masters/ms-admissions/on-campus-admissions/",
+  "source": "official",
+  "verify": [
+   "deadlines",
+   "english",
+   "tuition"
+  ],
+  "notes": "ON THE FORM: recommended 'MS in Artificial Intelligence'. Ask BU if its merit awards cover AI as well as 'MS in Computer Science'. Apply early for scholarship money, not at the deadline. Other BU options: MS Data Science (priority 1 Feb, about $74,000 total, scholarships around $10,000) and Engineering master's (priority 15 Jan).",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "Two recommendation letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Personal statement",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Not stated on the CS admissions page. Confirm with BU."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "BU doesn't require it. Admits who sent one averaged 80th percentile Quant, 60th Verbal."
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 95)",
+    "detail": "Fee waiver link on the admissions page"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 95,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "mit-eecs-phd",
+  "target": "suggested",
+  "short": "MIT EECS PhD",
+  "why": "PhD only, fully funded, and Fadel Adib's group admits through it. Name him as a preferred reader. Due 1 Dec.",
+  "university": "MIT",
+  "program": "PhD, Electrical Engineering & Computer Science (master's earned along the way)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-01"
+   }
+  ],
+  "app_fee": {
+   "amount": 90,
+   "currency": "USD",
+   "note": "Waiver route via MIT's graduate office"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Fully funded, assuming satisfactory progress"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5-6 years",
+   "basis": "Fully funded (tuition, stipend, insurance) with satisfactory progress."
+  },
+  "scholarships": [],
+  "language": "IELTS 7 / TOEFL 100 / Duolingo 130",
+  "gre": "Not used",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters",
+   "gre": {
+    "status": "no",
+    "note": "MIT EECS doesn't use GRE scores."
+   },
+   "english": {
+    "status": "test",
+    "note": "IELTS 7, TOEFL 100 or Duolingo 130."
+   },
+   "statement": "Two essays: research activities and goals; academic and intellectual journey",
+   "extras": [
+    "Choose preferred readers, such as Prof. Adib"
+   ]
+  },
+  "url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
+  "source": "official",
+  "verify": [],
+  "notes": "No standalone master's. Faculty won't discuss funding or supervision with anyone not yet admitted. Bachelor's must be finished by registration.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Two essays: research activities and goals; academic and intellectual journey",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "IELTS 7, TOEFL 100 or Duolingo 130."
+   },
+   {
+    "id": "extra0",
+    "label": "Choose preferred readers, such as Prof. Adib",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 90)",
+    "detail": "Waiver route via MIT's graduate office"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 90,
+  "tuition_year_usd": 0,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "toronto-msc",
+  "target": "suggested",
+  "short": "Toronto MSc",
+  "why": "Funded research master's in a top ML department. Due 1 Dec.",
+  "university": "University of Toronto",
+  "program": "MSc Computer Science (research stream)",
+  "country": "Canada",
+  "region": "CA",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-01"
+   }
+  ],
+  "app_fee": {
+   "amount": 135,
+   "currency": "CAD",
+   "note": "Non-refundable"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "CAD",
+   "per": "year",
+   "note": "Funding package for every full-time research-stream student, guaranteed 16 months. International tuition is about CAD 36,700."
+  },
+  "scholarships": [
+   {
+    "name": "Toronto research funding package",
+    "deadline": "2026-12-01",
+    "covers": "Enhanced package in 2026-27: CAD 39,500 take-home after tuition",
+    "how": "Comes with admission. Fall 2027 figures aren't out."
+   },
+   {
+    "name": "Vector Scholarship in AI",
+    "deadline": null,
+    "covers": "CAD 21,000",
+    "how": "Department nominates you, by late Feb 2027"
+   }
+  ],
+  "language": "Test, unless your degree was uniformly taught in English",
+  "gre": "Page doesn't require it",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three reference letters",
+   "gre": {
+    "status": "check",
+    "note": "The page doesn't list it as required."
+   },
+   "english": {
+    "status": "letter-or-test",
+    "note": "Toronto may ask for a letter confirming your degree was taught in English."
+   },
+   "extras": [
+    "No need to wait for a professor's reply before applying"
+   ]
+  },
+  "url": "https://web.cs.toronto.edu/graduate/how-to-apply",
+  "source": "official",
+  "verify": [
+   "opens"
+  ],
+  "notes": "Funding figures are for 2026-27. OGS-VISA, for international students, goes through the department by 15 Mar 2027.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three reference letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "English: AUB letter or test",
+    "detail": "Toronto may ask for a letter confirming your degree was taught in English."
+   },
+   {
+    "id": "gre",
+    "label": "Check whether the GRE is required",
+    "detail": "The page doesn't list it as required."
+   },
+   {
+    "id": "extra0",
+    "label": "No need to wait for a professor's reply before applying",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CAD 135)",
+    "detail": "Non-refundable"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 135,
+  "tuition_year_usd": 0,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "waterloo-mmath",
+  "target": "suggested",
+  "short": "Waterloo",
+  "why": "Every full-time MMath student gets a funding package. Thesis-based. Due 1 Dec.",
+  "university": "University of Waterloo",
+  "program": "MMath Computer Science (thesis)",
+  "country": "Canada",
+  "region": "CA",
+  "fields": [
+   "cs",
+   "ml",
+   "math",
+   "research"
+  ],
+  "opens": "2026-09-01",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-01"
+   }
+  ],
+  "scholarships": [
+   {
+    "name": "Waterloo funding package",
+    "deadline": "2026-12-01",
+    "covers": "Amount varies by status",
+    "how": "Comes with admission"
+   },
+   {
+    "name": "Vector Scholarship in AI",
+    "deadline": null,
+    "covers": "CAD 21,000",
+    "how": "Your program nominates you"
+   }
+  ],
+  "language": "Test required: an AUB English letter doesn't count",
+  "gre": "Not required",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters of reference",
+   "gre": {
+    "status": "no",
+    "note": "Not required for any CS graduate program."
+   },
+   "english": {
+    "status": "test",
+    "note": "A university letter on English instruction doesn't count, and TOEFL MyBest isn't accepted."
+   },
+   "extras": [
+    "You need a supervisor to be accepted, though not to apply: contact faculty"
+   ]
+  },
+  "url": "https://cs.uwaterloo.ca/future-graduate-students/applying-admissions",
+  "source": "official",
+  "verify": [
+   "opens",
+   "app_fee"
+  ],
+  "notes": "Every full-time MMath student gets a funding package, but the amounts vary and aren't published. CS programs want at least 78%, so check how AUB's 4.3 scale converts.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters of reference"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "A university letter on English instruction doesn't count, and TOEFL MyBest isn't accepted."
+   },
+   {
+    "id": "extra0",
+    "label": "You need a supervisor to be accepted, though not to apply: contact faculty",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "mila-msc",
+  "target": "suggested",
+  "short": "Mila",
+  "why": "Montreal's deep-learning institute, and a direct route to LLM research. Requests due 1 Dec.",
+  "university": "Mila (McGill, Université de Montréal, Polytechnique, HEC)",
+  "program": "Research MSc through a partner university (supervision request)",
+  "country": "Canada",
+  "region": "CA",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Mila supervision request",
+    "date": "2026-12-01"
+   }
+  ],
+  "scholarships": [],
+  "language": "Set by the university you enroll in",
+  "gre": "Set by the university you enroll in",
+  "requires": {
+   "letters_note": "Set by Mila's request form and the university",
+   "gre": {
+    "status": "check",
+    "note": "Depends on the university."
+   },
+   "english": {
+    "status": "check",
+    "note": "Depends on the university."
+   },
+   "statement": "Mila supervision request form",
+   "extras": [
+    "Choose professors whose work you know",
+    "Check if you must also apply directly to the partner university, and by when"
+   ]
+  },
+  "url": "https://mila.quebec/en/prospective-students/research-masters-and-phd",
+  "source": "official",
+  "verify": [
+   "opens",
+   "app_fee",
+   "tuition"
+  ],
+  "notes": "Mila doesn't grant degrees or state funding for internationals. McGill says thesis master's students are typically funded by their supervisor, and supervisor capacity in ML is limited.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Set by Mila's request form and the university"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Mila supervision request form",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "Check the English requirement",
+    "detail": "Depends on the university."
+   },
+   {
+    "id": "gre",
+    "label": "Check whether the GRE is required",
+    "detail": "Depends on the university."
+   },
+   {
+    "id": "extra0",
+    "label": "Choose professors whose work you know",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Check if you must also apply directly to the partner university, and by when",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "mit-orc",
+  "target": "suggested",
+  "short": "MIT ORC",
+  "why": "MIT master's in optimization, statistics and ML theory. Separate from EECS. Due 1 Dec.",
+  "university": "MIT Operations Research Center",
+  "program": "SM, Operations Research",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "math",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline (year not printed)",
+    "date": "2026-12-01"
+   }
+  ],
+  "app_fee": {
+   "amount": 90,
+   "currency": "USD"
+  },
+  "scholarships": [],
+  "language": "Official English test required. AUB isn't on the exempt list.",
+  "gre": "Optional",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters",
+   "gre": {
+    "status": "optional",
+    "note": "This test is optional."
+   },
+   "english": {
+    "status": "test",
+    "note": "All international applicants, with exemptions only for degrees from listed English-speaking countries."
+   },
+   "extras": []
+  },
+  "url": "https://orc.mit.edu/academics/admissions/",
+  "source": "official",
+  "verify": [
+   "deadlines",
+   "tuition",
+   "opens"
+  ],
+  "notes": "The admissions page doesn't state funding for internationals. Ask ORC before counting on it.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "All international applicants, with exemptions only for degrees from listed English-speaking countries."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "This test is optional."
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 90)",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 90,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "harvard-ds",
+  "university": "Harvard University",
+  "program": "SM Data Science",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "math",
+   "ml"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-01"
+   }
+  ],
+  "scholarships": [],
+  "language": "Test unless your bachelor's was taught in English: confirm for AUB",
+  "gre": "Optional",
+  "url": "https://seas.harvard.edu/masters-data-science/how-apply",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "tuition",
+   "opens"
+  ],
+  "notes": "Three letters. No SEAS financial aid for master's students, and only a few second-years become paid Teaching Fellows.",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
   "next_deadline": null,
   "status": "closed"
  },
