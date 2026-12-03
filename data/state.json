@@ -63,7 +63,7 @@
    "status": "ok"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
-   "hash": "ebc0b4710b72b7b673eee878f57982906497540fadfae9e84c4594e490ddbb28",
+   "hash": "aa6860cc3e35865d50bc007f8cdd553b85ce88a26d7894ed1d709d5e152388d8",
    "lines": [
     "Search Jobs - United Kingdom, Students: Internships - Jobs at Apple (UK)",
     "View all teams Students : Internships",
@@ -82,13 +82,7 @@
     "Share CAD Virtuoso Engineering Intern 200693133-5490",
     "Internship - Machine Learning Research - Speech-to-Speech Translation",
     "Share Internship - Machine Learning Research - Speech-to-Speech Translation 200690125-1251",
-    "The Machine Translation and Multilingual AI team is looking for research interns to explore open problems in speech-to-speech translation: how to build models that let people talk naturally with anyone, in any language, in real time.",
-    "GPU Design Verification Internship",
-    "Share GPU Design Verification Internship 200679652-1251",
-    "GPU Design Verification Internship",
-    "Share GPU Design Verification Internship 200679652-2114",
-    "GPU Design Verification Internship",
-    "Share GPU Design Verification Internship 200679652-3521"
+    "The Machine Translation and Multilingual AI team is looking for research interns to explore open problems in speech-to-speech translation: how to build models that let people talk naturally with anyone, in any language, in real time."
    ],
    "status": "ok"
   },
@@ -341,5 +335,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-02"
+ "last_digest": "2026-12-03"
 }

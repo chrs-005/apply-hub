@@ -1,288 +1,5 @@
 [
  {
-  "id": "cam-acs",
-  "target": "suggested",
-  "university": "University of Cambridge",
-  "short": "Cambridge",
-  "program": "MPhil Advanced Computer Science",
-  "country": "United Kingdom",
-  "region": "UK",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-09",
-  "deadlines": [
-   {
-    "label": "Funding deadline (one page says 2 Dec, another 8 Dec: use 2 Dec)",
-    "date": "2026-12-02",
-    "time": "23:59 GMT"
-   },
-   {
-    "label": "Final deadline",
-    "date": "2027-02-25"
-   }
-  ],
-  "app_fee": {
-   "amount": 85,
-   "currency": "GBP",
-   "note": "Fee waiver page exists; refundable within 14 days"
-  },
-  "tuition": null,
-  "total_cost": {
-   "usd": 90000,
-   "low": null,
-   "high": null,
-   "length": "about 11 months",
-   "basis": "Overseas fee not confirmed; assumed close to MLMI's GBP 48,192, plus living about GBP 19,860 for 2026-27 (reported)."
-  },
-  "scholarships": [
-   {
-    "name": "Gates Cambridge (non-US) / Cambridge Trust",
-    "deadline": "2026-12-02",
-    "covers": "Full cost",
-    "how": "Apply by the funding deadline. Gates needs a THIRD referee."
-   }
-  ],
-  "language": "IELTS/TOEFL evidence usually only after an offer. Lebanon isn't exempt.",
-  "gre": "Not mentioned on any Cambridge page",
-  "requires": {
-   "letters": 2,
-   "letters_note": "2 ACADEMIC referees with institutional emails (3 if applying for Gates). Must arrive by the deadline.",
-   "gre": {
-    "status": "no",
-    "note": "Not mentioned on the course or how-to-apply pages."
-   },
-   "english": {
-    "status": "after-offer",
-    "note": "Test usually needed only after an offer, dated within 2 years of the start. Check the required score on the course's Requirements tab."
-   },
-   "statement": "No general statement listed: 1-2 project proposals of max 500 words each",
-   "extras": [
-    "Two research themes in order of preference",
-    "Choose 5 modules (max 4 Michaelmas, max 2 Lent)",
-    "Transcripts uploaded before submitting",
-    "Possible interview 2-20 January"
-   ]
-  },
-  "url": "https://www.cst.cam.ac.uk/admissions/acs",
-  "source": "official",
-  "verify": [
-   "tuition",
-   "english"
-  ],
-  "notes": "ON THE FORM: 'MPhil in Advanced Computer Science'. The course closes 25 Feb 2027, but funding needs the earlier date. It needs its own separate application from MLMI. Research-oriented 9-month course, not a conversion course; wants the equivalent of a first-class CS degree. Also budget for a College fee.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "2 ACADEMIC referees with institutional emails (3 if applying for Gates). Must arrive by the deadline."
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "No general statement listed: 1-2 project proposals of max 500 words each",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (usually after an offer)",
-    "detail": "Test usually needed only after an offer, dated within 2 years of the start. Check the required score on the course's Requirements tab."
-   },
-   {
-    "id": "extra0",
-    "label": "Two research themes in order of preference",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Choose 5 modules (max 4 Michaelmas, max 2 Lent)",
-    "detail": ""
-   },
-   {
-    "id": "extra2",
-    "label": "Transcripts uploaded before submitting",
-    "detail": ""
-   },
-   {
-    "id": "extra3",
-    "label": "Possible interview 2-20 January",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (GBP 85)",
-    "detail": "Fee waiver page exists; refundable within 14 days"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 114,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-02",
-  "status": "open"
- },
- {
-  "id": "stanford-stats-phd",
-  "university": "Stanford University",
-  "program": "PhD Statistics",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "math",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application, 11:59pm PST",
-    "date": "2026-12-02"
-   }
-  ],
-  "app_fee": {
-   "amount": 125,
-   "currency": "USD"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Guaranteed 5 years of 12-month funding, for every admitted student"
-  },
-  "scholarships": [],
-  "language": "TOEFL 90 on the old scale, or IELTS 7.0",
-  "gre": "Required",
-  "url": "https://statistics.stanford.edu/admissions/statistics-phd-admissions",
-  "source": "official",
-  "verify": [
-   "opens"
-  ],
-  "notes": "Three letters. The GRE is required, so your scores must arrive in time. The Statistics MS has no funding.",
-  "app_fee_usd": 125,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-02",
-  "status": "open"
- },
- {
-  "id": "cam-part3",
-  "target": "suggested",
-  "short": "Part III",
-  "why": "The famous math/theory year, if you lean toward theory. Deadline 2 Feb.",
-  "requires": {
-   "letters": 2,
-   "letters_note": "Not re-checked: confirm on the program page",
-   "gre": {
-    "status": "no",
-    "note": "Not re-checked: confirm."
-   },
-   "english": {
-    "status": "test",
-    "note": "Not re-checked: confirm."
-   },
-   "statement": "Check the program page",
-   "extras": []
-  },
-  "university": "University of Cambridge",
-  "program": "MASt Mathematics (Part III)",
-  "country": "United Kingdom",
-  "region": "UK",
-  "fields": [
-   "math",
-   "research"
-  ],
-  "opens": "2026-09-09",
-  "deadlines": [
-   {
-    "label": "Funding deadline (typical)",
-    "date": "2026-12-02",
-    "estimate": true
-   },
-   {
-    "label": "Final deadline",
-    "date": "2027-02-02"
-   }
-  ],
-  "app_fee": {
-   "amount": 85,
-   "currency": "GBP"
-  },
-  "tuition": null,
-  "scholarships": [
-   {
-    "name": "Gates Cambridge / Cambridge Trust",
-    "deadline": "2026-12-02",
-    "covers": "Full cost",
-    "how": "Apply by the funding deadline"
-   }
-  ],
-  "language": "IELTS 7.5",
-  "gre": "Not required",
-  "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmaspmm",
-  "source": "aggregator",
-  "verify": [
-   "deadlines",
-   "tuition"
-  ],
-  "notes": "The famous 'Part III'. Excellent for theory/research and for quant.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "Not re-checked: confirm on the program page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Check the program page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Not re-checked: confirm."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (GBP 85)",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from third-party listings: confirm on the program page",
-  "app_fee_usd": 114,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-02",
-  "status": "open"
- },
- {
   "id": "stanford-ms",
   "target": "suggested",
   "why": "No GRE at all and your AUB letter may cover English, but it's three letters by 8 Dec and costs $125.",
@@ -3896,6 +3613,247 @@
   "status": "open"
  },
  {
+  "id": "cam-part3",
+  "target": "suggested",
+  "short": "Part III",
+  "why": "The famous math/theory year, if you lean toward theory. Deadline 2 Feb.",
+  "requires": {
+   "letters": 2,
+   "letters_note": "Not re-checked: confirm on the program page",
+   "gre": {
+    "status": "no",
+    "note": "Not re-checked: confirm."
+   },
+   "english": {
+    "status": "test",
+    "note": "Not re-checked: confirm."
+   },
+   "statement": "Check the program page",
+   "extras": []
+  },
+  "university": "University of Cambridge",
+  "program": "MASt Mathematics (Part III)",
+  "country": "United Kingdom",
+  "region": "UK",
+  "fields": [
+   "math",
+   "research"
+  ],
+  "opens": "2026-09-09",
+  "deadlines": [
+   {
+    "label": "Funding deadline (typical)",
+    "date": "2026-12-02",
+    "estimate": true
+   },
+   {
+    "label": "Final deadline",
+    "date": "2027-02-02"
+   }
+  ],
+  "app_fee": {
+   "amount": 85,
+   "currency": "GBP"
+  },
+  "tuition": null,
+  "scholarships": [
+   {
+    "name": "Gates Cambridge / Cambridge Trust",
+    "deadline": "2026-12-02",
+    "covers": "Full cost",
+    "how": "Apply by the funding deadline"
+   }
+  ],
+  "language": "IELTS 7.5",
+  "gre": "Not required",
+  "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmaspmm",
+  "source": "aggregator",
+  "verify": [
+   "deadlines",
+   "tuition"
+  ],
+  "notes": "The famous 'Part III'. Excellent for theory/research and for quant.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "Not re-checked: confirm on the program page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Check the program page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Not re-checked: confirm."
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (GBP 85)",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from third-party listings: confirm on the program page",
+  "app_fee_usd": 114,
+  "tuition_year_usd": null,
+  "next_deadline": "2027-02-02",
+  "status": "open"
+ },
+ {
+  "id": "cam-acs",
+  "target": "suggested",
+  "university": "University of Cambridge",
+  "short": "Cambridge",
+  "program": "MPhil Advanced Computer Science",
+  "country": "United Kingdom",
+  "region": "UK",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-09",
+  "deadlines": [
+   {
+    "label": "Funding deadline (one page says 2 Dec, another 8 Dec: use 2 Dec)",
+    "date": "2026-12-02",
+    "time": "23:59 GMT"
+   },
+   {
+    "label": "Final deadline",
+    "date": "2027-02-25"
+   }
+  ],
+  "app_fee": {
+   "amount": 85,
+   "currency": "GBP",
+   "note": "Fee waiver page exists; refundable within 14 days"
+  },
+  "tuition": null,
+  "total_cost": {
+   "usd": 90000,
+   "low": null,
+   "high": null,
+   "length": "about 11 months",
+   "basis": "Overseas fee not confirmed; assumed close to MLMI's GBP 48,192, plus living about GBP 19,860 for 2026-27 (reported)."
+  },
+  "scholarships": [
+   {
+    "name": "Gates Cambridge (non-US) / Cambridge Trust",
+    "deadline": "2026-12-02",
+    "covers": "Full cost",
+    "how": "Apply by the funding deadline. Gates needs a THIRD referee."
+   }
+  ],
+  "language": "IELTS/TOEFL evidence usually only after an offer. Lebanon isn't exempt.",
+  "gre": "Not mentioned on any Cambridge page",
+  "requires": {
+   "letters": 2,
+   "letters_note": "2 ACADEMIC referees with institutional emails (3 if applying for Gates). Must arrive by the deadline.",
+   "gre": {
+    "status": "no",
+    "note": "Not mentioned on the course or how-to-apply pages."
+   },
+   "english": {
+    "status": "after-offer",
+    "note": "Test usually needed only after an offer, dated within 2 years of the start. Check the required score on the course's Requirements tab."
+   },
+   "statement": "No general statement listed: 1-2 project proposals of max 500 words each",
+   "extras": [
+    "Two research themes in order of preference",
+    "Choose 5 modules (max 4 Michaelmas, max 2 Lent)",
+    "Transcripts uploaded before submitting",
+    "Possible interview 2-20 January"
+   ]
+  },
+  "url": "https://www.cst.cam.ac.uk/admissions/acs",
+  "source": "official",
+  "verify": [
+   "tuition",
+   "english"
+  ],
+  "notes": "ON THE FORM: 'MPhil in Advanced Computer Science'. The course closes 25 Feb 2027, but funding needs the earlier date. It needs its own separate application from MLMI. Research-oriented 9-month course, not a conversion course; wants the equivalent of a first-class CS degree. Also budget for a College fee.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "2 ACADEMIC referees with institutional emails (3 if applying for Gates). Must arrive by the deadline."
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "No general statement listed: 1-2 project proposals of max 500 words each",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (usually after an offer)",
+    "detail": "Test usually needed only after an offer, dated within 2 years of the start. Check the required score on the course's Requirements tab."
+   },
+   {
+    "id": "extra0",
+    "label": "Two research themes in order of preference",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Choose 5 modules (max 4 Michaelmas, max 2 Lent)",
+    "detail": ""
+   },
+   {
+    "id": "extra2",
+    "label": "Transcripts uploaded before submitting",
+    "detail": ""
+   },
+   {
+    "id": "extra3",
+    "label": "Possible interview 2-20 January",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (GBP 85)",
+    "detail": "Fee waiver page exists; refundable within 14 days"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 114,
+  "tuition_year_usd": null,
+  "next_deadline": "2027-02-25",
+  "status": "open"
+ },
+ {
   "id": "cmu-mscf",
   "target": "suggested",
   "short": "CMU Quant Finance",
@@ -5162,6 +5120,48 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": 90,
   "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "stanford-stats-phd",
+  "university": "Stanford University",
+  "program": "PhD Statistics",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "math",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application, 11:59pm PST",
+    "date": "2026-12-02"
+   }
+  ],
+  "app_fee": {
+   "amount": 125,
+   "currency": "USD"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Guaranteed 5 years of 12-month funding, for every admitted student"
+  },
+  "scholarships": [],
+  "language": "TOEFL 90 on the old scale, or IELTS 7.0",
+  "gre": "Required",
+  "url": "https://statistics.stanford.edu/admissions/statistics-phd-admissions",
+  "source": "official",
+  "verify": [
+   "opens"
+  ],
+  "notes": "Three letters. The GRE is required, so your scores must arrive in time. The Statistics MS has no funding.",
+  "app_fee_usd": 125,
+  "tuition_year_usd": 0,
   "next_deadline": null,
   "status": "closed"
  },
