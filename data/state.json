@@ -51,8 +51,10 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "lines": [],
+   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
+   "lines": [
+    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
+   ],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -61,11 +63,13 @@
    "status": "ok"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
-   "hash": "aa6860cc3e35865d50bc007f8cdd553b85ce88a26d7894ed1d709d5e152388d8",
+   "hash": "06f1c7f2af9786ac598aa47ea9a0b12ba63679c1d39d7d530c87786c210bacb6",
    "lines": [
     "Search Jobs - United Kingdom, Students: Internships - Jobs at Apple (UK)",
     "View all teams Students : Internships",
     "Students : Internships",
+    "Internship - Character Animation with Neural Networks",
+    "Share Internship - Character Animation with Neural Networks 200697249-2114",
     "Intern - Adaptive Modeling Speech",
     "Share Intern - Adaptive Modeling Speech 200697450-1251",
     "Software Engineering Intern, App Intelligence Experience",
@@ -304,7 +308,7 @@
     "Please be advised that our online application form (https://deai.ulb.ac.be/emundus/) is currently offline due to urgent security maintenance. Our technical team…",
     "DEAI Application Manual"
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://www.cs.ubc.ca/students/grad/prospective/": {
    "hash": "3892cb99112e0a0a3d08ba92c07a18f2c92919b6bf9decbf64496bc45933f307",
@@ -333,5 +337,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-06"
+ "last_digest": "2026-12-07"
 }
