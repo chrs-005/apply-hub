@@ -148,28 +148,39 @@
    "status": "ok"
   },
   "https://www.cst.cam.ac.uk/admissions/acs": {
-   "hash": "6f7bd57ffcd13d0fe36d007df31a5140a8256fdde4d670213839c4c4ab7344dd",
+   "hash": "f99ea46326daf18aad206cc33e2d17a9ee96cae37d6293994a9ff3d84c59b836",
    "lines": [
     "Fees and funding",
     "Targeted funding",
-    "Deadlines for Postgraduate applications",
+    "Deadlines for postgraduate applications",
     "Getting funding",
     "Funding competitions",
     "Funding competitions and grants",
-    "Guidance on deadlines and extensions Guidance on deadlines and extensions overview",
+    "Research funding sources",
+    "Current funding opportunities",
     "Funding competitions",
-    "Applications for admission in October 2027 will open on 9 September 2026. Places are limited and applicants are encouraged to apply early. Applications will close on 25 February 2027.",
-    "Applications for admission in October 2028 will open on 8 September 2027. Places are limited and applicants are encouraged to apply early. Applications will close on 25 February 2028.",
-    "Applicants should refer to the Postgraduate Admissions page for links to the application portal , deadlines, guidance and information.",
-    "Applicants who require funding support from the University and Cambridge Trust must submit their applications by 23:59 (GMT) on 8 December 2026 : see University funding deadlines .",
-    "Batch 3: All other applications, including Gates Cambridge Trusts (Rest of world) received before the 8 December 2026 deadline, will be considered in late December and early January 2027. Applicants invited to an interview by video conference or phone should make themselves available between 2-20 January 2027.",
-    "Batch 5: Applications received after 8 December 2026 but before 25 February 2027 will be considered in late March and early April 2027. Applicants invited to interview should make themselves available between 22 March and 30 April 2027.",
     "Funding competitions",
-    "Applicants wishing to be considered for funding competitions should check their eligibility on the University-wide Sources of Funding web page.",
-    "The application portal acts as a scholarship funding application as well as an application for admission. In most cases, no further funding application form is required. There are some exceptions, however: we recommend checking the Student Funding webpage which provides information about other grants for students applying to Cambridge and their closing dates.",
-    "Self-funding students may apply for admission up until 26 February but should note that places are limited and the department encourages an early application.",
-    "Postgraduate Loans for postgraduate degrees for eligible UK residents may be available. Please see the UK Government's web page for further details at https://www.gov.uk/funding-for-postgraduate-study .",
-    "Applications for Martingale Scholarships open on 12 August 2026 and close on 18 October 2026. These scholarships are for postgraduate courses starting in Autumn 2027."
+    "2027 will open on 9 September 2026. Places are limited",
+    "on 25 February 2027.",
+    "2028 will open on 8 September 2027. Places are limited",
+    "portal , deadlines, guidance and information.",
+    "Applicants who require funding support from the University",
+    "University funding deadlines .",
+    "(Rest of world) received before the 8 December 2026 deadline,",
+    "will be considered in late December and early January 2027. Applicants",
+    "themselves available between 2-20 January 2027.",
+    "before 25 February 2027 will be considered in late March and",
+    "early April 2027. Applicants invited to interview should make",
+    "themselves available between 22 March and 30 April 2027.",
+    "Funding competitions",
+    "Applicants wishing to be considered for funding competitions should",
+    "Funding web page.",
+    "The application portal acts as a scholarship funding",
+    "cases, no further funding application form is required. There are some",
+    "exceptions, however: we recommend checking the Student Funding",
+    "Self-funding students may apply for admission up",
+    "web page for further details at https://www.gov.uk/funding-for-postgraduate-study .",
+    "courses starting in Autumn 2027."
    ],
    "status": "ok"
   },
@@ -337,5 +348,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-08"
+ "last_digest": "2026-12-09"
 }
