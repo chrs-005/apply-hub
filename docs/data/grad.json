@@ -1,334 +1,5 @@
 [
  {
-  "id": "stanford-ms",
-  "target": "suggested",
-  "why": "No GRE at all and your AUB letter may cover English, but it's three letters by 8 Dec and costs $125.",
-  "university": "Stanford",
-  "short": "Stanford",
-  "program": "MS Computer Science",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Only deadline",
-    "date": "2026-12-08"
-   }
-  ],
-  "app_fee": {
-   "amount": 125,
-   "currency": "USD",
-   "note": "Waivers via Graduate Admissions"
-  },
-  "tuition": null,
-  "scholarships": [],
-  "language": "Exempt if all your degree teaching was in English; otherwise TOEFL/IELTS",
-  "gre": "Not required and not considered",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Exactly 3, at least 2 academic recommended",
-   "gre": {
-    "status": "no",
-    "note": "Not required and not considered."
-   },
-   "english": {
-    "status": "letter-or-test",
-    "note": "Exempt if all instruction was in English; the pages don't say how to prove it. Stanford's suggested TOEFL/IELTS date (October) has passed."
-   },
-   "statement": "Statement of purpose, max 2 pages",
-   "extras": [
-    "Publications listed on the CV and supplemental form"
-   ]
-  },
-  "url": "https://www.cs.stanford.edu/admissions/masters-admissions",
-  "source": "official",
-  "verify": [
-   "english",
-   "tuition"
-  ],
-  "notes": "CS doesn't fund MS students. Typical GPA at least 3.7.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Exactly 3, at least 2 academic recommended"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Statement of purpose, max 2 pages",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English: AUB letter or test",
-    "detail": "Exempt if all instruction was in English; the pages don't say how to prove it. Stanford's suggested TOEFL/IELTS date (October) has passed."
-   },
-   {
-    "id": "extra0",
-    "label": "Publications listed on the CV and supplemental form",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 125)",
-    "detail": "Waivers via Graduate Admissions"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 125,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-08",
-  "status": "open"
- },
- {
-  "id": "cam-mlmi",
-  "target": "core",
-  "short": "Cambridge MLMI",
-  "why": "Cambridge's ML master's, closer to your interests than Advanced Computer Science. Due 8 Dec.",
-  "university": "University of Cambridge",
-  "program": "MPhil in Machine Learning and Machine Intelligence",
-  "country": "United Kingdom",
-  "region": "UK",
-  "fields": [
-   "ml",
-   "math",
-   "research"
-  ],
-  "opens": "2026-09-09",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-08"
-   }
-  ],
-  "total_cost": {
-   "usd": 91000,
-   "low": null,
-   "high": null,
-   "length": "11 months",
-   "basis": "Overseas fee GBP 48,192 for 2026-27 (listing, confirm on the course page), plus living about GBP 19,860 (reported 2026-27 figure)."
-  },
-  "track": "master",
-  "letters_status": "Requested 19 Nov: Bazzi, Issa (must be in by 8 Dec, also the Gates deadline).",
-  "scholarships": [
-   {
-    "name": "Cambridge funding competition",
-    "deadline": "2026-12-02",
-    "covers": "Varies",
-    "how": "Your application must meet the earlier of the course and funding deadlines. Confirm the date on the course page."
-   }
-  ],
-  "language": "Check the course page",
-  "gre": "Check the course page",
-  "requires": {
-   "letters_note": "Check the course page",
-   "gre": {
-    "status": "check",
-    "note": "Not stated on the pages I read."
-   },
-   "english": {
-    "status": "check",
-    "note": "Not stated on the pages I read."
-   },
-   "extras": [
-    "Choose your track on the application: Machine Learning, or Speech and Language Processing for LLM work",
-    "Separate application from the MPhil in Advanced Computer Science"
-   ]
-  },
-  "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "tuition",
-   "gre",
-   "language"
-  ],
-  "notes": "ON THE FORM: 'MPhil in Machine Learning and Machine Intelligence', then a track. Tracks listed for 2026 entry: Speech and Language Processing, Computer Vision and Robotics, Human-Computer Interaction, Machine Learning, Biological Learning. 11 months from 1 Oct 2027. Admission is extremely selective.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Check the course page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "Check the English requirement",
-    "detail": "Not stated on the pages I read."
-   },
-   {
-    "id": "gre",
-    "label": "Check whether the GRE is required",
-    "detail": "Not stated on the pages I read."
-   },
-   {
-    "id": "extra0",
-    "label": "Choose your track on the application: Machine Learning, or Speech and Language Processing for LLM work",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Separate application from the MPhil in Advanced Computer Science",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-08",
-  "status": "open"
- },
- {
-  "id": "stanford-csphd",
-  "target": "core",
-  "short": "Stanford PhD",
-  "university": "Stanford University",
-  "program": "PhD Computer Science",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "PhD application deadline",
-    "date": "2026-12-08"
-   }
-  ],
-  "app_fee": {
-   "amount": 125,
-   "currency": "USD"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "PhD students are funded"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5-6 years",
-   "basis": "Funded PhD. Stanford allows only one degree program per year, and CS says MS or PhD, not both."
-  },
-  "track": "phd",
-  "letters_status": "Requested 19 Nov: Bazzi, Issa, Mohanna, plus Sabra as the 4th backup.",
-  "scholarships": [],
-  "language": "Check Stanford's English requirement for an AUB degree",
-  "gre": "Not required and not considered",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters",
-   "gre": {
-    "status": "no",
-    "note": "GRE scores are not required and not considered from PhD applicants."
-   },
-   "english": {
-    "status": "check",
-    "note": "Confirm Stanford's rule."
-   },
-   "extras": [
-    "Statement of purpose focused on research",
-    "One Stanford programme per year only"
-   ]
-  },
-  "url": "https://cs.stanford.edu/admissions/phd-admissions-frequently-asked-questions",
-  "source": "official",
-  "verify": [
-   "english"
-  ],
-  "notes": "Long shot (top 3, no publications yet), but funded, unlike ICME. Replaces Stanford ICME on your list.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "Check the English requirement",
-    "detail": "Confirm Stanford's rule."
-   },
-   {
-    "id": "extra0",
-    "label": "Statement of purpose focused on research",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "One Stanford programme per year only",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 125)",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 125,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-08",
-  "status": "open"
- },
- {
   "id": "cmu-mscs",
   "target": "core",
   "why": "Switched to the Machine Learning PhD (funded) in the same application. Ranked: ML PhD, LTI PhD, MS ML. Final deadline 9 Dec.",
@@ -4369,6 +4040,106 @@
   "status": "closed"
  },
  {
+  "id": "stanford-ms",
+  "target": "suggested",
+  "why": "No GRE at all and your AUB letter may cover English, but it's three letters by 8 Dec and costs $125.",
+  "university": "Stanford",
+  "short": "Stanford",
+  "program": "MS Computer Science",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Only deadline",
+    "date": "2026-12-08"
+   }
+  ],
+  "app_fee": {
+   "amount": 125,
+   "currency": "USD",
+   "note": "Waivers via Graduate Admissions"
+  },
+  "tuition": null,
+  "scholarships": [],
+  "language": "Exempt if all your degree teaching was in English; otherwise TOEFL/IELTS",
+  "gre": "Not required and not considered",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Exactly 3, at least 2 academic recommended",
+   "gre": {
+    "status": "no",
+    "note": "Not required and not considered."
+   },
+   "english": {
+    "status": "letter-or-test",
+    "note": "Exempt if all instruction was in English; the pages don't say how to prove it. Stanford's suggested TOEFL/IELTS date (October) has passed."
+   },
+   "statement": "Statement of purpose, max 2 pages",
+   "extras": [
+    "Publications listed on the CV and supplemental form"
+   ]
+  },
+  "url": "https://www.cs.stanford.edu/admissions/masters-admissions",
+  "source": "official",
+  "verify": [
+   "english",
+   "tuition"
+  ],
+  "notes": "CS doesn't fund MS students. Typical GPA at least 3.7.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Exactly 3, at least 2 academic recommended"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Statement of purpose, max 2 pages",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English: AUB letter or test",
+    "detail": "Exempt if all instruction was in English; the pages don't say how to prove it. Stanford's suggested TOEFL/IELTS date (October) has passed."
+   },
+   {
+    "id": "extra0",
+    "label": "Publications listed on the CV and supplemental form",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 125)",
+    "detail": "Waivers via Graduate Admissions"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 125,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
   "id": "eth-stats",
   "university": "ETH Zurich",
   "short": "ETH Statistics",
@@ -5120,6 +4891,235 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": 90,
   "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "cam-mlmi",
+  "target": "core",
+  "short": "Cambridge MLMI",
+  "why": "Cambridge's ML master's, closer to your interests than Advanced Computer Science. Due 8 Dec.",
+  "university": "University of Cambridge",
+  "program": "MPhil in Machine Learning and Machine Intelligence",
+  "country": "United Kingdom",
+  "region": "UK",
+  "fields": [
+   "ml",
+   "math",
+   "research"
+  ],
+  "opens": "2026-09-09",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-08"
+   }
+  ],
+  "total_cost": {
+   "usd": 91000,
+   "low": null,
+   "high": null,
+   "length": "11 months",
+   "basis": "Overseas fee GBP 48,192 for 2026-27 (listing, confirm on the course page), plus living about GBP 19,860 (reported 2026-27 figure)."
+  },
+  "track": "master",
+  "letters_status": "Requested 19 Nov: Bazzi, Issa (must be in by 8 Dec, also the Gates deadline).",
+  "scholarships": [
+   {
+    "name": "Cambridge funding competition",
+    "deadline": "2026-12-02",
+    "covers": "Varies",
+    "how": "Your application must meet the earlier of the course and funding deadlines. Confirm the date on the course page."
+   }
+  ],
+  "language": "Check the course page",
+  "gre": "Check the course page",
+  "requires": {
+   "letters_note": "Check the course page",
+   "gre": {
+    "status": "check",
+    "note": "Not stated on the pages I read."
+   },
+   "english": {
+    "status": "check",
+    "note": "Not stated on the pages I read."
+   },
+   "extras": [
+    "Choose your track on the application: Machine Learning, or Speech and Language Processing for LLM work",
+    "Separate application from the MPhil in Advanced Computer Science"
+   ]
+  },
+  "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "tuition",
+   "gre",
+   "language"
+  ],
+  "notes": "ON THE FORM: 'MPhil in Machine Learning and Machine Intelligence', then a track. Tracks listed for 2026 entry: Speech and Language Processing, Computer Vision and Robotics, Human-Computer Interaction, Machine Learning, Biological Learning. 11 months from 1 Oct 2027. Admission is extremely selective.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Check the course page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "Check the English requirement",
+    "detail": "Not stated on the pages I read."
+   },
+   {
+    "id": "gre",
+    "label": "Check whether the GRE is required",
+    "detail": "Not stated on the pages I read."
+   },
+   {
+    "id": "extra0",
+    "label": "Choose your track on the application: Machine Learning, or Speech and Language Processing for LLM work",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Separate application from the MPhil in Advanced Computer Science",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "stanford-csphd",
+  "target": "core",
+  "short": "Stanford PhD",
+  "university": "Stanford University",
+  "program": "PhD Computer Science",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "PhD application deadline",
+    "date": "2026-12-08"
+   }
+  ],
+  "app_fee": {
+   "amount": 125,
+   "currency": "USD"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "PhD students are funded"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5-6 years",
+   "basis": "Funded PhD. Stanford allows only one degree program per year, and CS says MS or PhD, not both."
+  },
+  "track": "phd",
+  "letters_status": "Requested 19 Nov: Bazzi, Issa, Mohanna, plus Sabra as the 4th backup.",
+  "scholarships": [],
+  "language": "Check Stanford's English requirement for an AUB degree",
+  "gre": "Not required and not considered",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters",
+   "gre": {
+    "status": "no",
+    "note": "GRE scores are not required and not considered from PhD applicants."
+   },
+   "english": {
+    "status": "check",
+    "note": "Confirm Stanford's rule."
+   },
+   "extras": [
+    "Statement of purpose focused on research",
+    "One Stanford programme per year only"
+   ]
+  },
+  "url": "https://cs.stanford.edu/admissions/phd-admissions-frequently-asked-questions",
+  "source": "official",
+  "verify": [
+   "english"
+  ],
+  "notes": "Long shot (top 3, no publications yet), but funded, unlike ICME. Replaces Stanford ICME on your list.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "Check the English requirement",
+    "detail": "Confirm Stanford's rule."
+   },
+   {
+    "id": "extra0",
+    "label": "Statement of purpose focused on research",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "One Stanford programme per year only",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 125)",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 125,
+  "tuition_year_usd": 0,
   "next_deadline": null,
   "status": "closed"
  },
