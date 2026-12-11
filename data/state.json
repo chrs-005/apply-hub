@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "c3192f8b5376530cd7b6e5115c3a31f696b418c2d6d47a172587f35a1247fce0",
+   "hash": "b9bf9fb64dc8f28bd7f0ad44e7b488d940bb60e1ea5393a2710817d54ca91bfe",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
+    "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
-    "Data Science Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
     "Quantitative Research Intern",
@@ -63,7 +63,7 @@
    "status": "ok"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
-   "hash": "06f1c7f2af9786ac598aa47ea9a0b12ba63679c1d39d7d530c87786c210bacb6",
+   "hash": "f7de67b4cfc4053c46afdc1a2653d39b2e0a51419490769f9756fbabbeab1c65",
    "lines": [
     "Search Jobs - United Kingdom, Students: Internships - Jobs at Apple (UK)",
     "View all teams Students : Internships",
@@ -81,10 +81,7 @@
     "Camera Software (Intern)",
     "Share Camera Software (Intern) 200694477-1251",
     "CAD Virtuoso Engineering Intern",
-    "Share CAD Virtuoso Engineering Intern 200693133-5490",
-    "Internship - Machine Learning Research - Speech-to-Speech Translation",
-    "Share Internship - Machine Learning Research - Speech-to-Speech Translation 200690125-1251",
-    "The Machine Translation and Multilingual AI team is looking for research interns to explore open problems in speech-to-speech translation: how to build models that let people talk naturally with anyone, in any language, in real time."
+    "Share CAD Virtuoso Engineering Intern 200693133-5490"
    ],
    "status": "ok"
   },
