@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "b9bf9fb64dc8f28bd7f0ad44e7b488d940bb60e1ea5393a2710817d54ca91bfe",
+   "hash": "77e9276329a88eac7aa89e842aeec4356331e112ffbb669f4ed25fee65349ac7",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Data Science Internship",
-    "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
+    "Data Science Internship",
+    "Machine Learning Research Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
     "Quantitative Research Intern",
@@ -51,10 +51,8 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
-   "lines": [
-    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
-   ],
+   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": [],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -86,7 +84,7 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "ok",
+   "status": "blocked",
    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "lines": []
   },
@@ -212,7 +210,7 @@
     "Scientifically admitted applicants will receive details about further steps for their application on the UZH online application portal (phase 2), about the existing deadlines and the official enrollment. Authorized copies of the documents (diploma, grades, certificate of knowledge of the English language) need to be submitted.",
     "Applications for a start in fall semester 2027 will be open from 15 November 2026 to 15 January 2027 (23:59 CET)."
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences": {
    "status": "blocked"
@@ -345,5 +343,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-11"
+ "last_digest": "2026-12-12"
 }
