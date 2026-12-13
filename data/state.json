@@ -182,20 +182,20 @@
    "status": "ok"
   },
   "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines": {
-   "hash": "f50a7cc9065729e05537020833e3e1a586454287fa212edfbffa102817f7c56f",
+   "hash": "617195edfaa9f5cb7537b4765c487f8c3b7aa773a60e4ccb1bf08faef33a4ac0",
    "lines": [
     "Key Dates for KAUST Admissions Timeline (2026-2027)",
     "Applications for Fall 2027 entry are now open.",
     "Spring 2027 Admission",
     "Spring 2027 admission is only open to PhD applicants.",
     "Round 1 application deadline 27 September 2026",
-    "Round 1 decisions released 19 November 2026",
+    "Round 1 decisions released by 19 November 2026",
     "Spring semester starts 17 January 2027",
     "Fall 2027 Admission",
     "Fall 2027 admission is open to MS, MS/PhD, and PhD applicants.",
     "Round 2 application open 28 September 2026",
     "Round 2 application deadline 3 January 2027",
-    "Round 2 decisions released 25 February 2027",
+    "Round 2 decisions released by 17 March 2027",
     "Fall semester starts 29 August 2027"
    ],
    "status": "ok"
@@ -345,5 +345,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-12"
+ "last_digest": "2026-12-13"
 }
