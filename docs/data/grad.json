@@ -1,689 +1,5 @@
 [
  {
-  "id": "epfl-cs",
-  "target": "core",
-  "university": "EPFL",
-  "short": "EPFL",
-  "program": "MSc Computer Science",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": "2026-11-15",
-  "deadlines": [
-   {
-    "label": "Round 1 (required for the Excellence Fellowship)",
-    "date": "2026-12-15"
-   },
-   {
-    "label": "Round 2",
-    "date": "2027-03-31"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF",
-   "note": "Non-refundable"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "total_cost": {
-   "usd": 71000,
-   "low": null,
-   "high": null,
-   "length": "2 years",
-   "basis": "Tuition CHF 2,190 a semester for foreign students (same ETH-Board rule as ETH; confirm on EPFL's page) x 4, plus living about CHF 2,000 a month (third-party estimate). An Excellence Fellowship or Research Scholars stipend cuts this a lot."
-  },
-  "track": "master",
-  "letters_status": "Not yet: Bazzi, Issa, Sabra. Emailed when you submit (form opens mid-November).",
-  "scholarships": [
-   {
-    "name": "EPFL Excellence Fellowship",
-    "deadline": "2026-12-15",
-    "covers": "CHF 10,000/semester, up to 4 semesters, + a reserved room",
-    "how": "Tick the box in the form. Must be paid and validated by Dec 15. Notified late March."
-   },
-   {
-    "name": "IC Research Scholars",
-    "deadline": "2026-12-15",
-    "covers": "About CHF 1,450 net/month for a year, extendable",
-    "how": "Tick the box on the form and add a paragraph naming labs to your statement. Can't be held with the Excellence Fellowship."
-   }
-  ],
-  "language": "English certificates welcome but not required",
-  "gre": "Optional: 'welcome but not compulsory'",
-  "requires": {
-   "letters": 3,
-   "letters_note": "3 ACADEMIC referees named; at least 2 letters must arrive, within 1 week after the deadline",
-   "gre": {
-    "status": "optional",
-    "note": "Welcome but not compulsory."
-   },
-   "english": {
-    "status": "none",
-    "note": "Certificates welcome, not required."
-   },
-   "statement": "Statement of purpose, max 1000 words (academic background + career strategy)",
-   "extras": [
-    "Passport or ID copy",
-    "Transcripts from EVERY university attended"
-   ]
-  },
-  "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
-  "source": "official",
-  "verify": [
-   "opens"
-  ],
-  "notes": "ON THE FORM: one program only. Recommended: 'Data Science'. Choose 'Computer Science' if you want a broader degree with more systems and software. Only ONE EPFL master's application per year, so choose between CS, Data Science and Financial Engineering. The form opens mid-November. EPFL IC says you can't start an MSc if you're already scheduled to receive a five-year degree in a closely related field: check this for the AUB B.E.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "3 ACADEMIC referees named; at least 2 letters must arrive, within 1 week after the deadline"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Statement of purpose, max 1000 words (academic background + career strategy)",
-    "detail": ""
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "Welcome but not compulsory."
-   },
-   {
-    "id": "extra0",
-    "label": "Passport or ID copy",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Transcripts from EVERY university attended",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (CHF 150)",
-    "detail": "Non-refundable"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "columbia-ms",
-  "target": "core",
-  "university": "Columbia University",
-  "short": "Columbia",
-  "program": "Electrical Engineering MS/PhD track (funded as a doctoral student if admitted)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "EE MS/PhD deadline (EE department flyer; confirm in the portal)",
-    "date": "2026-12-15"
-   }
-  ],
-  "app_fee": null,
-  "tuition": null,
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5-6 years",
-   "basis": "MS/PhD students are considered doctoral students and are eligible for equivalent funding (Columbia Engineering application). Funding is not promised: confirm with EE."
-  },
-  "track": "phd",
-  "letters_status": "Requested: Bazzi, Issa, Mohanna.",
-  "scholarships": [],
-  "language": "TOEFL/IELTS required unless an exception applies: recommended TOEFL 101 / IELTS 7",
-  "gre": "Requirement page blocked: assume needed until you check (most admits have 750+ quant on the older scale)",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Count not on the pages I could read; plan for 3. Submitted electronically.",
-   "gre": {
-    "status": "check",
-    "note": "Columbia's requirements page blocks me. CHECK THIS WEEK: it decides how much the GRE matters."
-   },
-   "english": {
-    "status": "test",
-    "note": "Recommended TOEFL 101 / IELTS 7. Exceptions per the SEAS policy; ask."
-   },
-   "statement": "Personal statement, 250-1000 words recommended",
-   "extras": []
-  },
-  "url": "https://www.ee.columbia.edu/ms-program-ee",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "gre",
-   "letters",
-   "english",
-   "tuition",
-   "deadlines"
-  ],
-  "notes": "ON THE FORM: department Electrical Engineering, then the MS/PhD track. Columbia Engineering allows only ONE programme per term: extra applications can be invalidated. Students without a master's who want a doctorate apply to the MS/PhD track (except CS). Judged as a doctoral applicant: research statement, name faculty in information theory / ML.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Count not on the pages I could read; plan for 3. Submitted electronically."
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Personal statement, 250-1000 words recommended",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Recommended TOEFL 101 / IELTS 7. Exceptions per the SEAS policy; ask."
-   },
-   {
-    "id": "gre",
-    "label": "Check whether the GRE is required",
-    "detail": "Columbia's requirements page blocks me. CHECK THIS WEEK: it decides how much the GRE matters."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "ucla-ms",
-  "target": "core",
-  "university": "UCLA",
-  "short": "UCLA",
-  "program": "ECE PhD (applying now; Diggavi hasn't replied yet)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "Fall admission deadline (page prints no year)",
-    "date": "2026-12-15",
-    "time": "23:59 Pacific"
-   }
-  ],
-  "app_fee": null,
-  "tuition": null,
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5 years",
-   "basis": "A UCLA ECE PhD is normally funded. If you fall back to the CS MS instead, budget about USD 130k (nonresident budget USD 76,034 a year)."
-  },
-  "track": "phd",
-  "letters_status": "Requested 20 Nov: Bazzi, Issa, Mohanna.",
-  "scholarships": [],
-  "language": "TOEFL 87 or IELTS 7.0, unless your degree is from a country where English is the main daily language: Lebanon probably isn't",
-  "gre": "Listed as optional, but the note only covers the 2025-26 cycle",
-  "requires": {
-   "letters": 3,
-   "letters_note": "At least 3, through the application link",
-   "gre": {
-    "status": "optional",
-    "note": "Page says optional and not required, for the 2025-26 cycle only. Confirm for Fall 2027."
-   },
-   "english": {
-    "status": "test",
-    "note": "TOEFL 87 or IELTS 7.0. Exempt only if English is both the country's main daily language and the medium of instruction."
-   },
-   "statement": "Statement of purpose (500 words) + personal statement (500 words)",
-   "extras": [
-    "Show $65,000 of funding for the first year (international students)"
-   ]
-  },
-  "url": "https://www.cs.ucla.edu/graduate-admissions/",
-  "source": "official",
-  "verify": [
-   "deadlines",
-   "app_fee",
-   "gre",
-   "tuition"
-  ],
-  "notes": "ON THE FORM: 'Computer Science MS'. Pick your ML or AI field of interest: it only assigns an advisor. You can't apply to both the MS and PhD. Fall-only intake. MS students aren't eligible for department funding. Decisions by late April.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "At least 3, through the application link"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Statement of purpose (500 words) + personal statement (500 words)",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "TOEFL 87 or IELTS 7.0. Exempt only if English is both the country's main daily language and the medium of instruction."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "Page says optional and not required, for the 2025-26 cycle only. Confirm for Fall 2027."
-   },
-   {
-    "id": "extra0",
-    "label": "Show $65,000 of funding for the first year (international students)",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "mit-mas",
-  "target": "core",
-  "short": "MIT Media Lab",
-  "why": "A fully funded MIT master's, and Fadel Adib's group admits through it.",
-  "university": "MIT Media Lab",
-  "program": "SM, Media Arts and Sciences (Signal Kinetics, Prof. Fadel Adib)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Firm deadline, 11:59pm ET",
-    "date": "2026-12-15"
-   }
-  ],
-  "app_fee": {
-   "amount": 90,
-   "currency": "USD",
-   "note": "Waiver route via MIT's graduate office"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Tuition, insurance and a stipend, renewed yearly with good progress"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "2 years",
-   "basis": "Fully funded: tuition, health insurance and a stipend. Unfunded, MIT's 9-month budget would be USD 109,017."
-  },
-  "track": "master",
-  "letters_status": "Not yet: Bazzi, Issa, Mohanna planned. Adib will flag your file.",
-  "scholarships": [
-   {
-    "name": "MAS full funding",
-    "deadline": "2026-12-15",
-    "covers": "Tuition, medical insurance and stipend",
-    "how": "All MAS students are funded"
-   }
-  ],
-  "language": "IELTS 7 / TOEFL 100 / Duolingo 135; AUB isn't on the waiver list",
-  "gre": "Not used",
-  "requires": {
-   "letters": 3,
-   "letters_note": "From faculty or supervisors",
-   "gre": {
-    "status": "no",
-    "note": "MAS doesn't require or use GRE scores."
-   },
-   "english": {
-    "status": "test",
-    "note": "IELTS 7, TOEFL 100, Duolingo 135 or Cambridge 190."
-   },
-   "statement": "Statement of objectives (up to 2 pages) + personal statement (max 500 words). Writing them with AI is not allowed.",
-   "extras": [
-    "Portfolio: check the MAS requirements page",
-    "List up to 3 research groups at the top of your statement, with Prof. Adib as preferred reader"
-   ]
-  },
-  "url": "https://www.media.mit.edu/graduate-program/apply/",
-  "source": "official",
-  "verify": [],
-  "notes": "ON THE FORM: 'Media Arts and Sciences', SM. List Signal Kinetics and Prof. Adib at the top of your statement. Group accepting new students. Decisions late February. Bachelor's must be finished by enrollment. A MAS PhD is only possible by applying from within the SM.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "From faculty or supervisors"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Statement of objectives (up to 2 pages) + personal statement (max 500 words). Writing them with AI is not allowed.",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "IELTS 7, TOEFL 100, Duolingo 135 or Cambridge 190."
-   },
-   {
-    "id": "extra0",
-    "label": "Portfolio: check the MAS requirements page",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "List up to 3 research groups at the top of your statement, with Prof. Adib as preferred reader",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (USD 90)",
-    "detail": "Waiver route via MIT's graduate office"
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": 90,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "caltech-phd",
-  "target": "suggested",
-  "short": "Caltech PhD",
-  "why": "PhD only: Caltech's CS master's is normally awarded on the way to the PhD. Check its work-authorization rule first.",
-  "university": "Caltech",
-  "program": "PhD, Computer Science or Computing & Mathematical Sciences",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "math",
-   "research"
-  ],
-  "opens": "2026-12-01",
-  "deadlines": [
-   {
-    "label": "CS and CMS deadline (from a list revised in 2024)",
-    "date": "2026-12-15"
-   }
-  ],
-  "app_fee": null,
-  "tuition": null,
-  "scholarships": [],
-  "language": "Check the application",
-  "gre": "Varies by program: check Caltech's GRE list",
-  "requires": {
-   "letters": 3,
-   "letters_note": "Three letters",
-   "gre": {
-    "status": "check",
-    "note": "Caltech says GRE policy differs by program."
-   },
-   "english": {
-    "status": "test",
-    "note": "Check the application."
-   },
-   "statement": "Essays",
-   "extras": [
-    "CV",
-    "Evidence of work authorization, needed by most funding sources unless other compensation can be arranged"
-   ]
-  },
-  "url": "https://www.cms.caltech.edu/academics/grad/grad_cms",
-  "source": "official",
-  "verify": [
-   "deadlines",
-   "gre",
-   "english",
-   "app_fee",
-   "tuition"
-  ],
-  "notes": "You can apply to only one option per cycle. Students can pick an advisor from 30+ CMS faculty. Ask how work authorization is handled for a Lebanese student before paying.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "3 recommendation letters",
-    "detail": "Three letters"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Essays",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Check the application."
-   },
-   {
-    "id": "gre",
-    "label": "Check whether the GRE is required",
-    "detail": "Caltech says GRE policy differs by program."
-   },
-   {
-    "id": "extra0",
-    "label": "CV",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Evidence of work authorization, needed by most funding sources unless other compensation can be arranged",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "ubc-msc",
-  "target": "suggested",
-  "short": "UBC MSc",
-  "why": "Guaranteed funding for research-track MSc students, and no GRE.",
-  "university": "University of British Columbia",
-  "program": "MSc Computer Science (research track)",
-  "country": "Canada",
-  "region": "CA",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline (year not printed)",
-    "date": "2026-12-15",
-    "estimate": true
-   }
-  ],
-  "scholarships": [
-   {
-    "name": "UBC research-track funding",
-    "deadline": "2026-12-15",
-    "covers": "At least the standard minimum for two years",
-    "how": "Comes with admission"
-   },
-   {
-    "name": "UBC Affiliated Fellowships",
-    "deadline": null,
-    "covers": "Amount not stated",
-    "how": "All citizenships. Usually due 1 Dec."
-   }
-  ],
-  "language": "IELTS 7.0, at least 6.5 per part. Lebanon isn't exempt.",
-  "gre": "Not reviewed: don't send it",
-  "requires": {
-   "letters_note": "Letters carry the greatest weight, per UBC's FAQ. Confirm the number.",
-   "gre": {
-    "status": "no",
-    "note": "UBC doesn't review GRE scores."
-   },
-   "english": {
-    "status": "test",
-    "note": "IELTS 7.0 with 6.5 per part. TOEFL MyBest isn't accepted."
-   },
-   "extras": []
-  },
-  "url": "https://www.cs.ubc.ca/students/grad/prospective/",
-  "source": "official",
-  "verify": [
-   "deadlines",
-   "app_fee"
-  ],
-  "notes": "The tuition award covers year 1 only. For 2026-27, international students get about CAD 30,467 net in year 1 and 24,728 in year 2. The deadline text sits on a page dated 2024, so confirm it for Fall 2027.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Letters carry the greatest weight, per UBC's FAQ. Confirm the number."
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "IELTS 7.0 with 6.5 per part. TOEFL MyBest isn't accepted."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
   "id": "utaustin-ms",
   "target": "core",
   "university": "University of Texas at Austin",
@@ -787,264 +103,7 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": null,
   "tuition_year_usd": null,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "uw-allen-phd",
-  "university": "University of Washington",
-  "program": "PhD Computer Science (Allen School)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": "2026-09-15",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-15"
-   }
-  ],
-  "app_fee": {
-   "amount": 90,
-   "currency": "USD"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Full support from start to degree for every PhD student"
-  },
-  "scholarships": [],
-  "language": "IELTS 6.5, or a letter that all instruction is in English",
-  "gre": "Not used",
-  "url": "https://www.cs.washington.edu/academics/phd/admissions/",
-  "source": "official",
-  "verify": [
-   "opens"
-  ],
-  "notes": "Three letters. There's no stand-alone full-time master's. The TOEFL minimum is printed oddly, so check it if you use TOEFL.",
-  "app_fee_usd": 90,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "epfl-ds",
-  "university": "EPFL",
-  "program": "MSc Data Science",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "ml",
-   "math"
-  ],
-  "opens": "2026-10-15",
-  "deadlines": [
-   {
-    "label": "Round 1 (fellowship)",
-    "date": "2026-12-15"
-   },
-   {
-    "label": "Round 2",
-    "date": "2027-03-31"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "scholarships": [
-   {
-    "name": "EPFL Excellence Fellowship",
-    "deadline": "2026-12-15",
-    "covers": "CHF 10,000/semester + housing",
-    "how": "Tick the box"
-   }
-  ],
-  "language": "English",
-  "gre": "Not required",
-  "url": "https://www.epfl.ch/education/master/how-to-apply/",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "opens"
-  ],
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "epfl-fe",
-  "university": "EPFL",
-  "program": "MSc Financial Engineering",
-  "country": "Switzerland",
-  "region": "CH",
-  "fields": [
-   "quant",
-   "math"
-  ],
-  "opens": "2026-10-15",
-  "deadlines": [
-   {
-    "label": "Round 1 (fellowship)",
-    "date": "2026-12-15"
-   },
-   {
-    "label": "Round 2",
-    "date": "2027-03-31"
-   }
-  ],
-  "app_fee": {
-   "amount": 150,
-   "currency": "CHF"
-  },
-  "tuition": {
-   "amount": 2190,
-   "currency": "CHF",
-   "per": "semester"
-  },
-  "scholarships": [
-   {
-    "name": "EPFL Excellence Fellowship",
-    "deadline": "2026-12-15",
-    "covers": "CHF 10,000/semester",
-    "how": "Tick the box"
-   }
-  ],
-  "language": "English",
-  "gre": "GMAT/GRE may be requested (check)",
-  "url": "https://www.epfl.ch/education/master/how-to-apply/",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "gre"
-  ],
-  "app_fee_usd": 188,
-  "tuition_year_usd": 5476,
-  "next_deadline": "2026-12-15",
-  "status": "open"
- },
- {
-  "id": "mbzuai-msc",
-  "target": "suggested",
-  "short": "MBZUAI",
-  "why": "Fully funded in Abu Dhabi, deadline 15 Dec. A strong financial backstop.",
-  "requires": {
-   "letters": 2,
-   "letters_note": "Not re-checked: confirm on the program page",
-   "gre": {
-    "status": "no",
-    "note": "Not re-checked: confirm."
-   },
-   "english": {
-    "status": "test",
-    "note": "Not re-checked: confirm."
-   },
-   "statement": "Check the program page",
-   "extras": []
-  },
-  "university": "MBZUAI (Abu Dhabi)",
-  "program": "MSc Machine Learning",
-  "country": "United Arab Emirates",
-  "region": "GULF",
-  "fields": [
-   "ml",
-   "cs",
-   "research"
-  ],
-  "opens": "2026-09-07",
-  "deadlines": [
-   {
-    "label": "Final deadline",
-    "date": "2026-12-15"
-   }
-  ],
-  "app_fee": {
-   "amount": 200,
-   "currency": "AED"
-  },
-  "tuition": {
-   "amount": 0,
-   "currency": "AED",
-   "per": "year",
-   "note": "Fully funded for admitted students"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "2 years",
-   "basis": "Fully funded for admitted students: tuition, a monthly stipend, housing, flights and insurance."
-  },
-  "track": "master",
-  "letters_status": "Not yet: 2 referees (one academic, one ideally a work supervisor). Planned: Bazzi + Mohanna.",
-  "scholarships": [
-   {
-    "name": "MBZUAI full scholarship",
-    "deadline": "2026-12-15",
-    "covers": "Tuition + AED 15,500/month + flights + insurance + UAE visa",
-    "how": "Automatic with admission"
-   }
-  ],
-  "language": "IELTS / TOEFL (check minimum)",
-  "gre": "Not required (check)",
-  "url": "https://mbzuai.ac.ae/study/admission-process",
-  "source": "aggregator",
-  "verify": [
-   "language"
-  ],
-  "notes": "Decisions by 31 Mar 2027. Lebanese passport works for a UAE student visa.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "2 recommendation letters",
-    "detail": "Not re-checked: confirm on the program page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "statement",
-    "label": "Check the program page",
-    "detail": ""
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "Not re-checked: confirm."
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee (AED 200)",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from third-party listings: confirm on the program page",
-  "app_fee_usd": 54,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-15",
+  "next_deadline": "2026-12-20",
   "status": "open"
  },
  {
@@ -3558,6 +2617,242 @@
   "status": "open"
  },
  {
+  "id": "epfl-cs",
+  "target": "core",
+  "university": "EPFL",
+  "short": "EPFL",
+  "program": "MSc Computer Science",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": "2026-11-15",
+  "deadlines": [
+   {
+    "label": "Round 1 (required for the Excellence Fellowship)",
+    "date": "2026-12-15"
+   },
+   {
+    "label": "Round 2",
+    "date": "2027-03-31"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF",
+   "note": "Non-refundable"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "total_cost": {
+   "usd": 71000,
+   "low": null,
+   "high": null,
+   "length": "2 years",
+   "basis": "Tuition CHF 2,190 a semester for foreign students (same ETH-Board rule as ETH; confirm on EPFL's page) x 4, plus living about CHF 2,000 a month (third-party estimate). An Excellence Fellowship or Research Scholars stipend cuts this a lot."
+  },
+  "track": "master",
+  "letters_status": "Not yet: Bazzi, Issa, Sabra. Emailed when you submit (form opens mid-November).",
+  "scholarships": [
+   {
+    "name": "EPFL Excellence Fellowship",
+    "deadline": "2026-12-15",
+    "covers": "CHF 10,000/semester, up to 4 semesters, + a reserved room",
+    "how": "Tick the box in the form. Must be paid and validated by Dec 15. Notified late March."
+   },
+   {
+    "name": "IC Research Scholars",
+    "deadline": "2026-12-15",
+    "covers": "About CHF 1,450 net/month for a year, extendable",
+    "how": "Tick the box on the form and add a paragraph naming labs to your statement. Can't be held with the Excellence Fellowship."
+   }
+  ],
+  "language": "English certificates welcome but not required",
+  "gre": "Optional: 'welcome but not compulsory'",
+  "requires": {
+   "letters": 3,
+   "letters_note": "3 ACADEMIC referees named; at least 2 letters must arrive, within 1 week after the deadline",
+   "gre": {
+    "status": "optional",
+    "note": "Welcome but not compulsory."
+   },
+   "english": {
+    "status": "none",
+    "note": "Certificates welcome, not required."
+   },
+   "statement": "Statement of purpose, max 1000 words (academic background + career strategy)",
+   "extras": [
+    "Passport or ID copy",
+    "Transcripts from EVERY university attended"
+   ]
+  },
+  "url": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/",
+  "source": "official",
+  "verify": [
+   "opens"
+  ],
+  "notes": "ON THE FORM: one program only. Recommended: 'Data Science'. Choose 'Computer Science' if you want a broader degree with more systems and software. Only ONE EPFL master's application per year, so choose between CS, Data Science and Financial Engineering. The form opens mid-November. EPFL IC says you can't start an MSc if you're already scheduled to receive a five-year degree in a closely related field: check this for the AUB B.E.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "3 ACADEMIC referees named; at least 2 letters must arrive, within 1 week after the deadline"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Statement of purpose, max 1000 words (academic background + career strategy)",
+    "detail": ""
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "Welcome but not compulsory."
+   },
+   {
+    "id": "extra0",
+    "label": "Passport or ID copy",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Transcripts from EVERY university attended",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (CHF 150)",
+    "detail": "Non-refundable"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "epfl-ds",
+  "university": "EPFL",
+  "program": "MSc Data Science",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "ml",
+   "math"
+  ],
+  "opens": "2026-10-15",
+  "deadlines": [
+   {
+    "label": "Round 1 (fellowship)",
+    "date": "2026-12-15"
+   },
+   {
+    "label": "Round 2",
+    "date": "2027-03-31"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "scholarships": [
+   {
+    "name": "EPFL Excellence Fellowship",
+    "deadline": "2026-12-15",
+    "covers": "CHF 10,000/semester + housing",
+    "how": "Tick the box"
+   }
+  ],
+  "language": "English",
+  "gre": "Not required",
+  "url": "https://www.epfl.ch/education/master/how-to-apply/",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "opens"
+  ],
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
+  "id": "epfl-fe",
+  "university": "EPFL",
+  "program": "MSc Financial Engineering",
+  "country": "Switzerland",
+  "region": "CH",
+  "fields": [
+   "quant",
+   "math"
+  ],
+  "opens": "2026-10-15",
+  "deadlines": [
+   {
+    "label": "Round 1 (fellowship)",
+    "date": "2026-12-15"
+   },
+   {
+    "label": "Round 2",
+    "date": "2027-03-31"
+   }
+  ],
+  "app_fee": {
+   "amount": 150,
+   "currency": "CHF"
+  },
+  "tuition": {
+   "amount": 2190,
+   "currency": "CHF",
+   "per": "semester"
+  },
+  "scholarships": [
+   {
+    "name": "EPFL Excellence Fellowship",
+    "deadline": "2026-12-15",
+    "covers": "CHF 10,000/semester",
+    "how": "Tick the box"
+   }
+  ],
+  "language": "English",
+  "gre": "GMAT/GRE may be requested (check)",
+  "url": "https://www.epfl.ch/education/master/how-to-apply/",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "gre"
+  ],
+  "app_fee_usd": 188,
+  "tuition_year_usd": 5476,
+  "next_deadline": "2027-03-31",
+  "status": "open"
+ },
+ {
   "id": "ed-ai",
   "university": "University of Edinburgh",
   "program": "MSc Artificial Intelligence",
@@ -3814,6 +3109,112 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": 188,
   "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "columbia-ms",
+  "target": "core",
+  "university": "Columbia University",
+  "short": "Columbia",
+  "program": "Electrical Engineering MS/PhD track (funded as a doctoral student if admitted)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "EE MS/PhD deadline (EE department flyer; confirm in the portal)",
+    "date": "2026-12-15"
+   }
+  ],
+  "app_fee": null,
+  "tuition": null,
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5-6 years",
+   "basis": "MS/PhD students are considered doctoral students and are eligible for equivalent funding (Columbia Engineering application). Funding is not promised: confirm with EE."
+  },
+  "track": "phd",
+  "letters_status": "Requested: Bazzi, Issa, Mohanna.",
+  "scholarships": [],
+  "language": "TOEFL/IELTS required unless an exception applies: recommended TOEFL 101 / IELTS 7",
+  "gre": "Requirement page blocked: assume needed until you check (most admits have 750+ quant on the older scale)",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Count not on the pages I could read; plan for 3. Submitted electronically.",
+   "gre": {
+    "status": "check",
+    "note": "Columbia's requirements page blocks me. CHECK THIS WEEK: it decides how much the GRE matters."
+   },
+   "english": {
+    "status": "test",
+    "note": "Recommended TOEFL 101 / IELTS 7. Exceptions per the SEAS policy; ask."
+   },
+   "statement": "Personal statement, 250-1000 words recommended",
+   "extras": []
+  },
+  "url": "https://www.ee.columbia.edu/ms-program-ee",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "gre",
+   "letters",
+   "english",
+   "tuition",
+   "deadlines"
+  ],
+  "notes": "ON THE FORM: department Electrical Engineering, then the MS/PhD track. Columbia Engineering allows only ONE programme per term: extra applications can be invalidated. Students without a master's who want a doctorate apply to the MS/PhD track (except CS). Judged as a doctoral applicant: research statement, name faculty in information theory / ML.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Count not on the pages I could read; plan for 3. Submitted electronically."
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Personal statement, 250-1000 words recommended",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Recommended TOEFL 101 / IELTS 7. Exceptions per the SEAS policy; ask."
+   },
+   {
+    "id": "gre",
+    "label": "Check whether the GRE is required",
+    "detail": "Columbia's requirements page blocks me. CHECK THIS WEEK: it decides how much the GRE matters."
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
   "next_deadline": null,
   "status": "closed"
  },
@@ -4143,6 +3544,118 @@
   "status": "closed"
  },
  {
+  "id": "ucla-ms",
+  "target": "core",
+  "university": "UCLA",
+  "short": "UCLA",
+  "program": "ECE PhD (applying now; Diggavi hasn't replied yet)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "Fall admission deadline (page prints no year)",
+    "date": "2026-12-15",
+    "time": "23:59 Pacific"
+   }
+  ],
+  "app_fee": null,
+  "tuition": null,
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5 years",
+   "basis": "A UCLA ECE PhD is normally funded. If you fall back to the CS MS instead, budget about USD 130k (nonresident budget USD 76,034 a year)."
+  },
+  "track": "phd",
+  "letters_status": "Requested 20 Nov: Bazzi, Issa, Mohanna.",
+  "scholarships": [],
+  "language": "TOEFL 87 or IELTS 7.0, unless your degree is from a country where English is the main daily language: Lebanon probably isn't",
+  "gre": "Listed as optional, but the note only covers the 2025-26 cycle",
+  "requires": {
+   "letters": 3,
+   "letters_note": "At least 3, through the application link",
+   "gre": {
+    "status": "optional",
+    "note": "Page says optional and not required, for the 2025-26 cycle only. Confirm for Fall 2027."
+   },
+   "english": {
+    "status": "test",
+    "note": "TOEFL 87 or IELTS 7.0. Exempt only if English is both the country's main daily language and the medium of instruction."
+   },
+   "statement": "Statement of purpose (500 words) + personal statement (500 words)",
+   "extras": [
+    "Show $65,000 of funding for the first year (international students)"
+   ]
+  },
+  "url": "https://www.cs.ucla.edu/graduate-admissions/",
+  "source": "official",
+  "verify": [
+   "deadlines",
+   "app_fee",
+   "gre",
+   "tuition"
+  ],
+  "notes": "ON THE FORM: 'Computer Science MS'. Pick your ML or AI field of interest: it only assigns an advisor. You can't apply to both the MS and PhD. Fall-only intake. MS students aren't eligible for department funding. Decisions by late April.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "At least 3, through the application link"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Statement of purpose (500 words) + personal statement (500 words)",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "TOEFL 87 or IELTS 7.0. Exempt only if English is both the country's main daily language and the medium of instruction."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "Page says optional and not required, for the 2025-26 cycle only. Confirm for Fall 2027."
+   },
+   {
+    "id": "extra0",
+    "label": "Show $65,000 of funding for the first year (international students)",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
   "id": "bu-ms",
   "target": "core",
   "university": "Boston University",
@@ -4367,6 +3880,243 @@
   "status": "closed"
  },
  {
+  "id": "mit-mas",
+  "target": "core",
+  "short": "MIT Media Lab",
+  "why": "A fully funded MIT master's, and Fadel Adib's group admits through it.",
+  "university": "MIT Media Lab",
+  "program": "SM, Media Arts and Sciences (Signal Kinetics, Prof. Fadel Adib)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Firm deadline, 11:59pm ET",
+    "date": "2026-12-15"
+   }
+  ],
+  "app_fee": {
+   "amount": 90,
+   "currency": "USD",
+   "note": "Waiver route via MIT's graduate office"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Tuition, insurance and a stipend, renewed yearly with good progress"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "2 years",
+   "basis": "Fully funded: tuition, health insurance and a stipend. Unfunded, MIT's 9-month budget would be USD 109,017."
+  },
+  "track": "master",
+  "letters_status": "Not yet: Bazzi, Issa, Mohanna planned. Adib will flag your file.",
+  "scholarships": [
+   {
+    "name": "MAS full funding",
+    "deadline": "2026-12-15",
+    "covers": "Tuition, medical insurance and stipend",
+    "how": "All MAS students are funded"
+   }
+  ],
+  "language": "IELTS 7 / TOEFL 100 / Duolingo 135; AUB isn't on the waiver list",
+  "gre": "Not used",
+  "requires": {
+   "letters": 3,
+   "letters_note": "From faculty or supervisors",
+   "gre": {
+    "status": "no",
+    "note": "MAS doesn't require or use GRE scores."
+   },
+   "english": {
+    "status": "test",
+    "note": "IELTS 7, TOEFL 100, Duolingo 135 or Cambridge 190."
+   },
+   "statement": "Statement of objectives (up to 2 pages) + personal statement (max 500 words). Writing them with AI is not allowed.",
+   "extras": [
+    "Portfolio: check the MAS requirements page",
+    "List up to 3 research groups at the top of your statement, with Prof. Adib as preferred reader"
+   ]
+  },
+  "url": "https://www.media.mit.edu/graduate-program/apply/",
+  "source": "official",
+  "verify": [],
+  "notes": "ON THE FORM: 'Media Arts and Sciences', SM. List Signal Kinetics and Prof. Adib at the top of your statement. Group accepting new students. Decisions late February. Bachelor's must be finished by enrollment. A MAS PhD is only possible by applying from within the SM.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "From faculty or supervisors"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Statement of objectives (up to 2 pages) + personal statement (max 500 words). Writing them with AI is not allowed.",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "IELTS 7, TOEFL 100, Duolingo 135 or Cambridge 190."
+   },
+   {
+    "id": "extra0",
+    "label": "Portfolio: check the MAS requirements page",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "List up to 3 research groups at the top of your statement, with Prof. Adib as preferred reader",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (USD 90)",
+    "detail": "Waiver route via MIT's graduate office"
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": 90,
+  "tuition_year_usd": 0,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "caltech-phd",
+  "target": "suggested",
+  "short": "Caltech PhD",
+  "why": "PhD only: Caltech's CS master's is normally awarded on the way to the PhD. Check its work-authorization rule first.",
+  "university": "Caltech",
+  "program": "PhD, Computer Science or Computing & Mathematical Sciences",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "math",
+   "research"
+  ],
+  "opens": "2026-12-01",
+  "deadlines": [
+   {
+    "label": "CS and CMS deadline (from a list revised in 2024)",
+    "date": "2026-12-15"
+   }
+  ],
+  "app_fee": null,
+  "tuition": null,
+  "scholarships": [],
+  "language": "Check the application",
+  "gre": "Varies by program: check Caltech's GRE list",
+  "requires": {
+   "letters": 3,
+   "letters_note": "Three letters",
+   "gre": {
+    "status": "check",
+    "note": "Caltech says GRE policy differs by program."
+   },
+   "english": {
+    "status": "test",
+    "note": "Check the application."
+   },
+   "statement": "Essays",
+   "extras": [
+    "CV",
+    "Evidence of work authorization, needed by most funding sources unless other compensation can be arranged"
+   ]
+  },
+  "url": "https://www.cms.caltech.edu/academics/grad/grad_cms",
+  "source": "official",
+  "verify": [
+   "deadlines",
+   "gre",
+   "english",
+   "app_fee",
+   "tuition"
+  ],
+  "notes": "You can apply to only one option per cycle. Students can pick an advisor from 30+ CMS faculty. Ask how work authorization is handled for a Lebanese student before paying.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "3 recommendation letters",
+    "detail": "Three letters"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Essays",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Check the application."
+   },
+   {
+    "id": "gre",
+    "label": "Check whether the GRE is required",
+    "detail": "Caltech says GRE policy differs by program."
+   },
+   {
+    "id": "extra0",
+    "label": "CV",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Evidence of work authorization, needed by most funding sources unless other compensation can be arranged",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
   "id": "toronto-msc",
   "target": "suggested",
   "short": "Toronto MSc",
@@ -4568,6 +4318,101 @@
     "id": "extra0",
     "label": "You need a supervisor to be accepted, though not to apply: contact faculty",
     "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "ubc-msc",
+  "target": "suggested",
+  "short": "UBC MSc",
+  "why": "Guaranteed funding for research-track MSc students, and no GRE.",
+  "university": "University of British Columbia",
+  "program": "MSc Computer Science (research track)",
+  "country": "Canada",
+  "region": "CA",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline (year not printed)",
+    "date": "2026-12-15",
+    "estimate": true
+   }
+  ],
+  "scholarships": [
+   {
+    "name": "UBC research-track funding",
+    "deadline": "2026-12-15",
+    "covers": "At least the standard minimum for two years",
+    "how": "Comes with admission"
+   },
+   {
+    "name": "UBC Affiliated Fellowships",
+    "deadline": null,
+    "covers": "Amount not stated",
+    "how": "All citizenships. Usually due 1 Dec."
+   }
+  ],
+  "language": "IELTS 7.0, at least 6.5 per part. Lebanon isn't exempt.",
+  "gre": "Not reviewed: don't send it",
+  "requires": {
+   "letters_note": "Letters carry the greatest weight, per UBC's FAQ. Confirm the number.",
+   "gre": {
+    "status": "no",
+    "note": "UBC doesn't review GRE scores."
+   },
+   "english": {
+    "status": "test",
+    "note": "IELTS 7.0 with 6.5 per part. TOEFL MyBest isn't accepted."
+   },
+   "extras": []
+  },
+  "url": "https://www.cs.ubc.ca/students/grad/prospective/",
+  "source": "official",
+  "verify": [
+   "deadlines",
+   "app_fee"
+  ],
+  "notes": "The tuition award covers year 1 only. For 2026-27, international students get about CAD 30,467 net in year 1 and 24,728 in year 2. The deadline text sits on a page dated 2024, so confirm it for Fall 2027.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Letters carry the greatest weight, per UBC's FAQ. Confirm the number."
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "IELTS 7.0 with 6.5 per part. TOEFL MyBest isn't accepted."
    },
    {
     "id": "fee",
@@ -5166,6 +5011,48 @@
   "status": "closed"
  },
  {
+  "id": "uw-allen-phd",
+  "university": "University of Washington",
+  "program": "PhD Computer Science (Allen School)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": "2026-09-15",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-15"
+   }
+  ],
+  "app_fee": {
+   "amount": 90,
+   "currency": "USD"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Full support from start to degree for every PhD student"
+  },
+  "scholarships": [],
+  "language": "IELTS 6.5, or a letter that all instruction is in English",
+  "gre": "Not used",
+  "url": "https://www.cs.washington.edu/academics/phd/admissions/",
+  "source": "official",
+  "verify": [
+   "opens"
+  ],
+  "notes": "Three letters. There's no stand-alone full-time master's. The TOEFL minimum is printed oddly, so check it if you use TOEFL.",
+  "app_fee_usd": 90,
+  "tuition_year_usd": 0,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
   "id": "harvard-ds",
   "university": "Harvard University",
   "program": "SM Data Science",
@@ -5411,6 +5298,119 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": 188,
   "tuition_year_usd": 5476,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "mbzuai-msc",
+  "target": "suggested",
+  "short": "MBZUAI",
+  "why": "Fully funded in Abu Dhabi, deadline 15 Dec. A strong financial backstop.",
+  "requires": {
+   "letters": 2,
+   "letters_note": "Not re-checked: confirm on the program page",
+   "gre": {
+    "status": "no",
+    "note": "Not re-checked: confirm."
+   },
+   "english": {
+    "status": "test",
+    "note": "Not re-checked: confirm."
+   },
+   "statement": "Check the program page",
+   "extras": []
+  },
+  "university": "MBZUAI (Abu Dhabi)",
+  "program": "MSc Machine Learning",
+  "country": "United Arab Emirates",
+  "region": "GULF",
+  "fields": [
+   "ml",
+   "cs",
+   "research"
+  ],
+  "opens": "2026-09-07",
+  "deadlines": [
+   {
+    "label": "Final deadline",
+    "date": "2026-12-15"
+   }
+  ],
+  "app_fee": {
+   "amount": 200,
+   "currency": "AED"
+  },
+  "tuition": {
+   "amount": 0,
+   "currency": "AED",
+   "per": "year",
+   "note": "Fully funded for admitted students"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "2 years",
+   "basis": "Fully funded for admitted students: tuition, a monthly stipend, housing, flights and insurance."
+  },
+  "track": "master",
+  "letters_status": "Not yet: 2 referees (one academic, one ideally a work supervisor). Planned: Bazzi + Mohanna.",
+  "scholarships": [
+   {
+    "name": "MBZUAI full scholarship",
+    "deadline": "2026-12-15",
+    "covers": "Tuition + AED 15,500/month + flights + insurance + UAE visa",
+    "how": "Automatic with admission"
+   }
+  ],
+  "language": "IELTS / TOEFL (check minimum)",
+  "gre": "Not required (check)",
+  "url": "https://mbzuai.ac.ae/study/admission-process",
+  "source": "aggregator",
+  "verify": [
+   "language"
+  ],
+  "notes": "Decisions by 31 Mar 2027. Lebanese passport works for a UAE student visa.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "2 recommendation letters",
+    "detail": "Not re-checked: confirm on the program page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "statement",
+    "label": "Check the program page",
+    "detail": ""
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "Not re-checked: confirm."
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee (AED 200)",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from third-party listings: confirm on the program page",
+  "app_fee_usd": 54,
+  "tuition_year_usd": 0,
   "next_deadline": null,
   "status": "closed"
  }

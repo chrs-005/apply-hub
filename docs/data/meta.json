@@ -1,16 +1,15 @@
 {
- "last_scan": "2026-12-15T11:59+00:00",
- "duration_s": 109,
- "open_internships": 121,
+ "last_scan": "2026-12-16T05:55+00:00",
+ "duration_s": 188,
+ "open_internships": 115,
  "new_this_scan": 3,
- "companies_ok": 55,
+ "companies_ok": 56,
  "companies_failed": [
   "Old Mission",
   "NVIDIA",
-  "Hugging Face",
   "Doctolib"
  ],
- "notifications_sent": 0,
+ "notifications_sent": 15,
  "fx_to_usd": {
   "USD": 1.0,
   "EUR": 1.16,
