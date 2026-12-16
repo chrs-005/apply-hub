@@ -20,18 +20,18 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "c97ed15ce05a9081b94126dc6947b666bde879ae84f9581b2a20a79666bc41ed",
+   "hash": "77e9276329a88eac7aa89e842aeec4356331e112ffbb669f4ed25fee65349ac7",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
+    "Natural Language Processing Internship",
     "Quant Research Internship",
     "Data Science Internship",
     "Machine Learning Research Internship",
-    "Natural Language Processing Internship",
-    "Software Engineering Internship",
     "Machine Learning Engineer Internship",
+    "Software Engineering Internship",
     "Quantitative Research Intern",
     "Research Engineering Intern",
     "FPGA Engineering Intern",
@@ -86,7 +86,7 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "ok",
+   "status": "blocked",
    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "lines": []
   },
@@ -212,7 +212,7 @@
     "Scientifically admitted applicants will receive details about further steps for their application on the UZH online application portal (phase 2), about the existing deadlines and the official enrollment. Authorized copies of the documents (diploma, grades, certificate of knowledge of the English language) need to be submitted.",
     "Applications for a start in fall semester 2027 will be open from 15 November 2026 to 15 January 2027 (23:59 CET)."
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences": {
    "status": "blocked"
@@ -336,14 +336,14 @@
    "status": "blocked"
   },
   "https://www.epfl.ch/schools/ic/education/master/research-scholars/": {
-   "hash": "df5b3e67671043bcc54736a36e3cfd15edd0ccaff90009162e908691e36fdb74",
+   "hash": "c94c84f11a0a08b66df15be21c92f10d06ea89e4003e993fc1eb7c7866a62743",
    "lines": [
     "The Research Scholars MSc Program is a highly competitive program that offers Master’s students a unique research experience: In addition to the standard Master cursus, scholars work part-time on a research project together with PhD students and faculty, and receive a stipend for their research work from the beginning of September of the year they arrive on campus.",
-    "Interested students should apply to an IC Master program (December 15 or March 31) and indicate their willingness to participate in the Research Scholars MSc Program by checking the appropriate box on the master’s application form.",
+    "Interested students should apply to an IC Master program (December 15) and indicate their willingness to participate in the Research Scholars MSc Program by checking the appropriate box on the master’s application form.",
     "Scholars receive approximately CHF 1’450.- net per month (same amount paid each month on the basis of 65 hours per month at CHF 25.- gross per hour)."
    ],
    "status": "ok"
   }
  },
- "last_digest": "2026-12-15"
+ "last_digest": "2026-12-16"
 }
