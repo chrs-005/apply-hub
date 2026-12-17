@@ -20,18 +20,19 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "c932019805a4b2d4f8db41e9118f7e491c42d7094ac48d07070c7c185ad126ef",
+   "hash": "e6365e63caa29fb97c0478c70c63adeeba035d08d7ef00da3c3f68df54b55792",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Quant Research Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
+    "Quant Research Internship",
     "Data Science Internship",
-    "Software Engineering Internship",
+    "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
+    "Software Engineering Internship",
     "Quantitative Research Intern",
     "Research Engineering Intern",
     "FPGA Engineering Intern",
@@ -60,7 +61,7 @@
   "https://careers.sig.com/campus-programs": {
    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "lines": [],
-   "status": "ok"
+   "status": "error"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
    "hash": "f7de67b4cfc4053c46afdc1a2653d39b2e0a51419490769f9756fbabbeab1c65",
@@ -307,16 +308,18 @@
    "status": "ok"
   },
   "https://deai.ulb.be/": {
-   "hash": "84c7d199031347353bdee38616bb0e5bc10a19fc43e4d86615dd0f27b3cda3c9",
+   "hash": "e28b222d7c6c39cc24a19b0627d15e42b839674f1436d1a62b2eb5e1af9dd885",
    "lines": [
     "Preparing a Successful Application",
     "Preparing a Successful Application",
+    "Application Portal Temporarily Unavailable",
+    "Following a cybersecurity incident at ULB, the Application Portal remains temporarily unavailable. Please check the website regularly for updates on…",
     "Applications Now Open: New Online Application System Available",
     "We are pleased to inform you that our new online application system for the Erasmus Mundus Master DEAI is now…",
     "Please be advised that our online application form (https://deai.ulb.ac.be/emundus/) is currently offline due to urgent security maintenance. Our technical team…",
     "DEAI Application Manual"
    ],
-   "status": "error"
+   "status": "ok"
   },
   "https://www.cs.ubc.ca/students/grad/prospective/": {
    "hash": "3892cb99112e0a0a3d08ba92c07a18f2c92919b6bf9decbf64496bc45933f307",
