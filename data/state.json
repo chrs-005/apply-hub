@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "28ca3819a69228d84f67a6307822413970719e4c27b6db065f32b7afca5be96f",
+   "hash": "9bf3b90fec35d6d0c14ecec1f3fdf57f10b17bd2e64ad90b6f0bd210620ddfa6",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Data Science Internship",
-    "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
+    "Data Science Internship",
+    "Machine Learning Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -64,11 +64,14 @@
    "status": "error"
   },
   "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR": {
-   "hash": "f7de67b4cfc4053c46afdc1a2653d39b2e0a51419490769f9756fbabbeab1c65",
+   "hash": "54b0a03f0b2147a2c404802bb4adb1ebb3533690d3e990e1ac3ab3230c7a2aff",
    "lines": [
     "Search Jobs - United Kingdom, Students: Internships - Jobs at Apple (UK)",
     "View all teams Students : Internships",
     "Students : Internships",
+    "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+    "Share Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation 200701681-1251",
+    "In Siri AI we must develop new ways to measure product quality so that we can consistently deliver a great experience to our users. As an intern on the Siri Agentic Evaluation team, you will develop and improve methods to ensure our evaluation is trustworthy across all the languages, platforms and features that Siri supports.",
     "Internship - Character Animation with Neural Networks",
     "Share Internship - Character Animation with Neural Networks 200697249-2114",
     "Intern - Adaptive Modeling Speech",
@@ -276,7 +279,7 @@
    "status": "ok"
   },
   "https://deepmind.google/scholarships/": {
-   "hash": "5cc598bbd8c5a6bafa5a5749f3637eb5ea198493e99835f57bc9d5df77593cb6",
+   "hash": "961de3877066049cd75ace342e9e25c9f7d9a3e5a6650985b4ffd89c304f3e4a",
    "lines": [
     "Build responsible AI applications at scale",
     "Design advanced algorithms for math and applications in computing",
@@ -285,8 +288,8 @@
     "Postgraduate scholarships",
     "Starting in 2017, scholarship funding allowed recipient universities to provide financial support to students seeking to study graduate courses relating to AI and adjacent fields. Scholars were also offered support from a Google DeepMind mentor, and had opportunities to attend leading AI academic conferences and Google DeepMind events.",
     "In 2026, Google DeepMind AI Masters scholarships in the UK will be delivered by Martingale Foundation. For more information, please visit the Martingale website . Applications are now closed.",
-    "For applicants and scholars selected by host universities outside of the UK, AI Masters scholarships for 2026 are administered by the Institute of International Education (IIE). For more information, visit IIEâs website .",
-    "The Pan-African âAI for Scienceâ Masters program scholarships are offered directly by AI for Science Masters (AIMS).",
+    "For applicants and scholars selected by host universities outside of the UK, AI Masters scholarships for 2026 are administered by the Institute of International Education (IIE). For more information, visit IIE’s website .",
+    "The Pan-African ‘AI for Science’ Masters program scholarships are offered directly by AI for Science Masters (AIMS).",
     "Our funding will help AIMS provide full scholarships, equipment and compute, with the goal of supporting 160 African students by July 2027.",
     "Applications and more information"
    ],
@@ -308,12 +311,12 @@
    "status": "ok"
   },
   "https://deai.ulb.be/": {
-   "hash": "e28b222d7c6c39cc24a19b0627d15e42b839674f1436d1a62b2eb5e1af9dd885",
+   "hash": "f537b659720e6e04e09d222abf957843dc9db1d2fd28186b6bce1305f867d477",
    "lines": [
     "Preparing a Successful Application",
     "Preparing a Successful Application",
     "Application Portal Temporarily Unavailable",
-    "Following a cybersecurity incident at ULB, the Application Portal remains temporarily unavailable. Please check the website regularly for updates on…",
+    "Following a cybersecurity incident at ULB, the Application Portal remains temporarily unavailable. The contact form is also unavailable. Candidates are…",
     "Applications Now Open: New Online Application System Available",
     "We are pleased to inform you that our new online application system for the Erasmus Mundus Master DEAI is now…",
     "Please be advised that our online application form (https://deai.ulb.ac.be/emundus/) is currently offline due to urgent security maintenance. Our technical team…",
