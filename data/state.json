@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "28ca3819a69228d84f67a6307822413970719e4c27b6db065f32b7afca5be96f",
+   "hash": "9bf3b90fec35d6d0c14ecec1f3fdf57f10b17bd2e64ad90b6f0bd210620ddfa6",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Data Science Internship",
-    "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
+    "Data Science Internship",
+    "Machine Learning Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -181,7 +181,7 @@
     "web page for further details at https://www.gov.uk/funding-for-postgraduate-study .",
     "courses starting in Autumn 2027."
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines": {
    "hash": "617195edfaa9f5cb7537b4765c487f8c3b7aa773a60e4ccb1bf08faef33a4ac0",
@@ -349,5 +349,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-18"
+ "last_digest": "2026-12-19"
 }
