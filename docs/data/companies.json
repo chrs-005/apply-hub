@@ -244,10 +244,10 @@
   "type": "bigtech",
   "tier": 2,
   "ats": "amazon",
-  "ok": false,
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.amazon.jobs/en/search.json?base_query=intern&normalized_country_code%5B%5D=FRA&result_limit=100",
-  "raw_count": 0,
-  "open_internships": 0,
+  "ok": true,
+  "error": null,
+  "raw_count": 265,
+  "open_internships": 31,
   "opens": "Aug – Nov",
   "careers": "https://www.amazon.jobs/en/teams/internships-for-students"
  },
@@ -282,7 +282,7 @@
   "ats": "greenhouse",
   "ok": true,
   "error": null,
-  "raw_count": 741,
+  "raw_count": 740,
   "open_internships": 3,
   "opens": "Aug – Nov",
   "careers": ""
@@ -414,7 +414,7 @@
   "ats": "greenhouse",
   "ok": true,
   "error": null,
-  "raw_count": 725,
+  "raw_count": 724,
   "open_internships": 0,
   "opens": "Sep – Jan (many roles are PhD-only)",
   "careers": ""
