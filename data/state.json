@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "e6365e63caa29fb97c0478c70c63adeeba035d08d7ef00da3c3f68df54b55792",
+   "hash": "9bf3b90fec35d6d0c14ecec1f3fdf57f10b17bd2e64ad90b6f0bd210620ddfa6",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Infrastructure Software Engineering Internship",
     "Infrastructure Software Engineering Internship",
-    "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
     "Data Science Internship",
+    "Machine Learning Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -149,7 +149,7 @@
    "status": "ok"
   },
   "https://www.cst.cam.ac.uk/admissions/acs": {
-   "hash": "f99ea46326daf18aad206cc33e2d17a9ee96cae37d6293994a9ff3d84c59b836",
+   "hash": "632a1ddcabb00b977d8593a0b8ca314ca91c4fdad6546f80f6abb97422067ab9",
    "lines": [
     "Fees and funding",
     "Targeted funding",
@@ -157,6 +157,7 @@
     "Getting funding",
     "Funding competitions",
     "Funding competitions and grants",
+    "Guidance on deadlines and extensions",
     "Research funding sources",
     "Current funding opportunities",
     "Funding competitions",

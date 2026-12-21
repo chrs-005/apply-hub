@@ -1,225 +1,5 @@
 [
  {
-  "id": "utaustin-ms",
-  "target": "core",
-  "university": "University of Texas at Austin",
-  "short": "UT Austin",
-  "program": "MS Computer Science",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml"
-  ],
-  "opens": "2026-10-15",
-  "deadlines": [
-   {
-    "label": "Application deadline",
-    "date": "2026-12-15"
-   },
-   {
-    "label": "Letters of recommendation",
-    "date": "2026-12-20"
-   }
-  ],
-  "app_fee": null,
-  "tuition": null,
-  "total_cost": {
-   "usd": 75000,
-   "low": 63000,
-   "high": 89000,
-   "length": "1.5-2 years",
-   "basis": "UT Austin's 2026-27 nonresident graduate budget: USD 41,880-44,279 a year, tuition included. Texas has frozen tuition through 2027."
-  },
-  "track": "master",
-  "letters_status": "Requested 20 Nov: Bazzi, Issa, Mohanna (letters due 20 Dec).",
-  "scholarships": [],
-  "language": "Check UT's English rule for an AUB degree",
-  "gre": "Optional",
-  "requires": {
-   "letters_note": "Check the page",
-   "gre": {
-    "status": "optional",
-    "note": "Optional: send it only if it strengthens your application."
-   },
-   "english": {
-    "status": "check",
-    "note": "Not confirmed on the pages I read."
-   },
-   "extras": [
-    "No application-fee waivers for international applicants"
-   ]
-  },
-  "url": "https://cs.utexas.edu/graduate-program/masters-program/apply-graduate",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "letters",
-   "english"
-  ],
-  "notes": "Top-10 CS department, about USD 75k total. Applying to the MS (the PhD has no stated fallback to the MS). Deadline 15 Dec, letters by 20 Dec.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Check the page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "Check the English requirement",
-    "detail": "Not confirmed on the pages I read."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "Optional: send it only if it strengthens your application."
-   },
-   {
-    "id": "extra0",
-    "label": "No application-fee waivers for international applicants",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": null,
-  "next_deadline": "2026-12-20",
-  "status": "open"
- },
- {
-  "id": "psu-phd",
-  "target": "suggested",
-  "why": "Removed: you meant UPenn, and Penn State ranks too low for a PhD you want. Re-add if needed.",
-  "university": "Penn State",
-  "short": "Penn State PhD",
-  "program": "PhD Computer Science and Engineering",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "cs",
-   "ml",
-   "research"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "Application deadline for fall",
-    "date": "2026-12-20"
-   }
-  ],
-  "app_fee": null,
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "Graduate assistantships pay tuition, a monthly stipend and 80% of health insurance"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5 years",
-   "basis": "Graduate assistantships pay tuition, a monthly stipend and 80% of health insurance (Penn State EECS). Not every admit is guaranteed one: ask."
-  },
-  "scholarships": [],
-  "language": "TOEFL 80 (speaking 19) or IELTS 6.5. Lebanon isn't on the exemption list.",
-  "gre": "Optional for the PhD",
-  "requires": {
-   "letters_note": "Check the page",
-   "gre": {
-    "status": "optional",
-    "note": "Optional for PhD applicants."
-   },
-   "english": {
-    "status": "test",
-    "note": "TOEFL 80 / IELTS 6.5; no exemption for Lebanon."
-   },
-   "extras": [
-    "Penn State reviews only your most recent degree application: apply to the PhD only",
-    "Research statement naming 2-3 faculty"
-   ]
-  },
-  "url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-CSE.aspx",
-  "source": "official",
-  "verify": [
-   "app_fee",
-   "letters"
-  ],
-  "notes": "A realistic funded PhD option. Funding isn't promised to every admit, so ask about assistantships. Name faculty whose ML or theory work matches yours.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Check the page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "English test (TOEFL / IELTS)",
-    "detail": "TOEFL 80 / IELTS 6.5; no exemption for Lebanon."
-   },
-   {
-    "id": "gre",
-    "label": "GRE (optional: send it if it helps)",
-    "detail": "Optional for PhD applicants."
-   },
-   {
-    "id": "extra0",
-    "label": "Penn State reviews only your most recent degree application: apply to the PhD only",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Research statement naming 2-3 faculty",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-20",
-  "status": "open"
- },
- {
   "id": "rutgers-phd",
   "target": "core",
   "university": "Rutgers University",
@@ -4853,6 +4633,226 @@
   "checklist_source": "Built from the requirements on the official pages",
   "app_fee_usd": null,
   "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "utaustin-ms",
+  "target": "core",
+  "university": "University of Texas at Austin",
+  "short": "UT Austin",
+  "program": "MS Computer Science",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml"
+  ],
+  "opens": "2026-10-15",
+  "deadlines": [
+   {
+    "label": "Application deadline",
+    "date": "2026-12-15"
+   },
+   {
+    "label": "Letters of recommendation",
+    "date": "2026-12-20"
+   }
+  ],
+  "app_fee": null,
+  "tuition": null,
+  "total_cost": {
+   "usd": 75000,
+   "low": 63000,
+   "high": 89000,
+   "length": "1.5-2 years",
+   "basis": "UT Austin's 2026-27 nonresident graduate budget: USD 41,880-44,279 a year, tuition included. Texas has frozen tuition through 2027."
+  },
+  "track": "master",
+  "letters_status": "Requested 20 Nov: Bazzi, Issa, Mohanna (letters due 20 Dec).",
+  "scholarships": [],
+  "language": "Check UT's English rule for an AUB degree",
+  "gre": "Optional",
+  "requires": {
+   "letters_note": "Check the page",
+   "gre": {
+    "status": "optional",
+    "note": "Optional: send it only if it strengthens your application."
+   },
+   "english": {
+    "status": "check",
+    "note": "Not confirmed on the pages I read."
+   },
+   "extras": [
+    "No application-fee waivers for international applicants"
+   ]
+  },
+  "url": "https://cs.utexas.edu/graduate-program/masters-program/apply-graduate",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "letters",
+   "english"
+  ],
+  "notes": "Top-10 CS department, about USD 75k total. Applying to the MS (the PhD has no stated fallback to the MS). Deadline 15 Dec, letters by 20 Dec.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Check the page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "Check the English requirement",
+    "detail": "Not confirmed on the pages I read."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "Optional: send it only if it strengthens your application."
+   },
+   {
+    "id": "extra0",
+    "label": "No application-fee waivers for international applicants",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": null,
+  "next_deadline": null,
+  "status": "closed"
+ },
+ {
+  "id": "psu-phd",
+  "target": "suggested",
+  "why": "Removed: you meant UPenn, and Penn State ranks too low for a PhD you want. Re-add if needed.",
+  "university": "Penn State",
+  "short": "Penn State PhD",
+  "program": "PhD Computer Science and Engineering",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "cs",
+   "ml",
+   "research"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "Application deadline for fall",
+    "date": "2026-12-20"
+   }
+  ],
+  "app_fee": null,
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "Graduate assistantships pay tuition, a monthly stipend and 80% of health insurance"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5 years",
+   "basis": "Graduate assistantships pay tuition, a monthly stipend and 80% of health insurance (Penn State EECS). Not every admit is guaranteed one: ask."
+  },
+  "scholarships": [],
+  "language": "TOEFL 80 (speaking 19) or IELTS 6.5. Lebanon isn't on the exemption list.",
+  "gre": "Optional for the PhD",
+  "requires": {
+   "letters_note": "Check the page",
+   "gre": {
+    "status": "optional",
+    "note": "Optional for PhD applicants."
+   },
+   "english": {
+    "status": "test",
+    "note": "TOEFL 80 / IELTS 6.5; no exemption for Lebanon."
+   },
+   "extras": [
+    "Penn State reviews only your most recent degree application: apply to the PhD only",
+    "Research statement naming 2-3 faculty"
+   ]
+  },
+  "url": "https://www.eecs.psu.edu/students/graduate/EECS-How-to-apply-CSE.aspx",
+  "source": "official",
+  "verify": [
+   "app_fee",
+   "letters"
+  ],
+  "notes": "A realistic funded PhD option. Funding isn't promised to every admit, so ask about assistantships. Name faculty whose ML or theory work matches yours.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Check the page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "English test (TOEFL / IELTS)",
+    "detail": "TOEFL 80 / IELTS 6.5; no exemption for Lebanon."
+   },
+   {
+    "id": "gre",
+    "label": "GRE (optional: send it if it helps)",
+    "detail": "Optional for PhD applicants."
+   },
+   {
+    "id": "extra0",
+    "label": "Penn State reviews only your most recent degree application: apply to the PhD only",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Research statement naming 2-3 faculty",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": 0,
   "next_deadline": null,
   "status": "closed"
  },
