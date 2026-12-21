@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "9bf3b90fec35d6d0c14ecec1f3fdf57f10b17bd2e64ad90b6f0bd210620ddfa6",
+   "hash": "6121b56b94732be4ba3954d0ac9e3ebd94d83fa29b700c04aa4383e0ee76f935",
    "lines": [
     "Students & graduates",
     "Engineering internships",
+    "Internships",
     "Infrastructure Software Engineering Internship",
-    "Infrastructure Software Engineering Internship",
-    "Natural Language Processing Internship",
-    "Quant Research Internship",
     "Data Science Internship",
     "Machine Learning Research Internship",
+    "Natural Language Processing Internship",
+    "Quant Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -52,10 +52,8 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
-   "lines": [
-    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
-   ],
+   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": [],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -90,7 +88,7 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "ok",
+   "status": "blocked",
    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "lines": []
   },
@@ -352,5 +350,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-20"
+ "last_digest": "2026-12-21"
 }
