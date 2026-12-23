@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "6121b56b94732be4ba3954d0ac9e3ebd94d83fa29b700c04aa4383e0ee76f935",
+   "hash": "78a3cde6876e0d8fa9c05c7057ef124976fc6fa1c2b828b94fff90c241cb5c26",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
+    "Quant Research Internship",
     "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
-    "Quant Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -217,7 +217,7 @@
     "Scientifically admitted applicants will receive details about further steps for their application on the UZH online application portal (phase 2), about the existing deadlines and the official enrollment. Authorized copies of the documents (diploma, grades, certificate of knowledge of the English language) need to be submitted.",
     "Applications for a start in fall semester 2027 will be open from 15 November 2026 to 15 January 2027 (23:59 CET)."
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences": {
    "status": "blocked"
@@ -312,15 +312,16 @@
    "status": "ok"
   },
   "https://deai.ulb.be/": {
-   "hash": "f537b659720e6e04e09d222abf957843dc9db1d2fd28186b6bce1305f867d477",
+   "hash": "ac8dac2b9e29893d39c293e82baa4e3db801b39bd1f4625c319959e35b649e43",
    "lines": [
     "Preparing a Successful Application",
     "Preparing a Successful Application",
+    "Application Portal Available",
+    "Access to the application portal has been restored. Applicants may now resume their existing applications or submit new ones. The…",
     "Application Portal Temporarily Unavailable",
     "Following a cybersecurity incident at ULB, the Application Portal remains temporarily unavailable. The contact form is also unavailable. Candidates are…",
     "Applications Now Open: New Online Application System Available",
     "We are pleased to inform you that our new online application system for the Erasmus Mundus Master DEAI is now…",
-    "Please be advised that our online application form (https://deai.ulb.ac.be/emundus/) is currently offline due to urgent security maintenance. Our technical team…",
     "DEAI Application Manual"
    ],
    "status": "ok"
@@ -352,5 +353,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-22"
+ "last_digest": "2026-12-23"
 }
