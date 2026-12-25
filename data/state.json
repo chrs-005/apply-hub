@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "6121b56b94732be4ba3954d0ac9e3ebd94d83fa29b700c04aa4383e0ee76f935",
+   "hash": "78a3cde6876e0d8fa9c05c7057ef124976fc6fa1c2b828b94fff90c241cb5c26",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
+    "Quant Research Internship",
     "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
-    "Quant Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -353,5 +353,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-24"
+ "last_digest": "2026-12-25"
 }
