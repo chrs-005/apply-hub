@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "bf69dd61ca717edf905c549f722a35c134034befb2d834bed033feb002a237bf",
+   "hash": "78a3cde6876e0d8fa9c05c7057ef124976fc6fa1c2b828b94fff90c241cb5c26",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
-    "Machine Learning Research Internship",
-    "Natural Language Processing Internship",
     "Quant Research Internship",
     "Data Science Internship",
+    "Machine Learning Research Internship",
+    "Natural Language Processing Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -52,10 +52,8 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
-   "lines": [
-    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
-   ],
+   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": [],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -187,7 +185,7 @@
    "status": "ok"
   },
   "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines": {
-   "hash": "617195edfaa9f5cb7537b4765c487f8c3b7aa773a60e4ccb1bf08faef33a4ac0",
+   "hash": "0718f9cd4c5f863c6ec3d076124538272ef1055b5e5cee47d697590b9265d48d",
    "lines": [
     "Key Dates for KAUST Admissions Timeline (2026-2027)",
     "Applications for Fall 2027 entry are now open.",
@@ -197,10 +195,14 @@
     "Round 1 decisions released by 19 November 2026",
     "Spring semester starts 17 January 2027",
     "Fall 2027 Admission",
-    "Fall 2027 admission is open to MS, MS/PhD, and PhD applicants.",
+    "Fall 2027 admission is open to MS and PhD applicants.",
     "Round 2 application open 28 September 2026",
     "Round 2 application deadline 3 January 2027",
     "Round 2 decisions released by 17 March 2027",
+    "Fall semester starts 29 August 2027",
+    "Round 3 application open 4 January 2027",
+    "Round 3 application deadline 21 March 2027",
+    "Round 3 decisions released by 12 May 2027",
     "Fall semester starts 29 August 2027"
    ],
    "status": "ok"
@@ -353,5 +355,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-27"
+ "last_digest": "2026-12-28"
 }
