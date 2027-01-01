@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "075d42954be4f3f64415c8596635516a2913dbff4d840ad0ed22af0200af42fa",
+   "hash": "8c5b464761bc58cfd034307e6ba26c287a725fc3c1adefc04a910553eee43e12",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
+    "Quant Research Internship",
     "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
-    "Quant Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -53,8 +53,10 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "lines": [],
+   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
+   "lines": [
+    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
+   ],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -89,9 +91,11 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "blocked",
-   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "lines": []
+   "status": "ok",
+   "hash": "673f651c1addc8431df3a9426d20e4deb49c2e106a7b5abfdae45a5d3e7b5eb5",
+   "lines": [
+    "Copyright Maven Securities 2027"
+   ]
   },
   "https://ethz.ch/en/studies/registration-application/master/application/how-to-apply/application-schedule.html": {
    "hash": "078f9ee0aa69f62dac1d6cea59a4b5bd1035d9157df2ced247c3741eed2fd4aa",
