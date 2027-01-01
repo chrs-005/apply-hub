@@ -1,115 +1,5 @@
 [
  {
-  "id": "rutgers-phd",
-  "target": "core",
-  "university": "Rutgers University",
-  "short": "Rutgers PhD",
-  "program": "PhD Electrical and Computer Engineering (Prof. Salim El Rouayheb)",
-  "country": "United States",
-  "region": "US",
-  "fields": [
-   "ml",
-   "research"
-  ],
-  "opens": null,
-  "deadlines": [
-   {
-    "label": "Fall, full funding consideration (2022 handbook date; confirm)",
-    "date": "2026-12-31"
-   },
-   {
-    "label": "Fall, limited funding",
-    "date": "2027-03-01"
-   }
-  ],
-  "app_fee": null,
-  "tuition": {
-   "amount": 0,
-   "currency": "USD",
-   "per": "year",
-   "note": "PhD applicants are automatically considered for funding (GA/TA/fellowships)"
-  },
-  "total_cost": {
-   "usd": 0,
-   "low": null,
-   "high": null,
-   "length": "about 5 years",
-   "basis": "PhD applicants are automatically considered for graduate assistantships and fellowships. Funding isn't promised to every admit, so ask Prof. El Rouayheb."
-  },
-  "track": "phd",
-  "letters_status": "Not yet: Bazzi, Issa, Mohanna planned.",
-  "scholarships": [],
-  "language": "Check Rutgers' English rule for an AUB degree",
-  "gre": "Check the page",
-  "requires": {
-   "letters_note": "Check the page",
-   "english": {
-    "status": "check",
-    "note": "Not confirmed."
-   },
-   "extras": [
-    "Reach out to Prof. Salim El Rouayheb first (personal connection)",
-    "Ask whether PhD applicants can be considered for the MS"
-   ]
-  },
-  "url": "https://ece.rutgers.edu/graduate-application-deadlines",
-  "source": "official",
-  "verify": [
-   "deadline",
-   "app_fee",
-   "letters",
-   "english"
-  ],
-  "notes": "Funded PhD with a professor you have a connection to: your best PhD safety. Deadline from the 2022 ECE handbook (31 Dec for full funding); confirm on the deadlines page or with ECEGradProgram@soe.rutgers.edu.",
-  "checklist": [
-   {
-    "id": "referees",
-    "label": "Recommendation letters: check the program page",
-    "detail": "Check the page"
-   },
-   {
-    "id": "cv",
-    "label": "CV (grad-school version)",
-    "detail": ""
-   },
-   {
-    "id": "transcripts",
-    "label": "Transcripts",
-    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
-   },
-   {
-    "id": "english",
-    "label": "Check the English requirement",
-    "detail": "Not confirmed."
-   },
-   {
-    "id": "extra0",
-    "label": "Reach out to Prof. Salim El Rouayheb first (personal connection)",
-    "detail": ""
-   },
-   {
-    "id": "extra1",
-    "label": "Ask whether PhD applicants can be considered for the MS",
-    "detail": ""
-   },
-   {
-    "id": "fee",
-    "label": "Pay the application fee",
-    "detail": "Amount not confirmed: check the application."
-   },
-   {
-    "id": "submit",
-    "label": "Submit",
-    "detail": ""
-   }
-  ],
-  "checklist_source": "Built from the requirements on the official pages",
-  "app_fee_usd": null,
-  "tuition_year_usd": 0,
-  "next_deadline": "2026-12-31",
-  "status": "open"
- },
- {
   "id": "kaust-ms",
   "target": "suggested",
   "short": "KAUST",
@@ -2257,6 +2147,116 @@
   "status": "open"
  },
  {
+  "id": "rutgers-phd",
+  "target": "core",
+  "university": "Rutgers University",
+  "short": "Rutgers PhD",
+  "program": "PhD Electrical and Computer Engineering (Prof. Salim El Rouayheb)",
+  "country": "United States",
+  "region": "US",
+  "fields": [
+   "ml",
+   "research"
+  ],
+  "opens": null,
+  "deadlines": [
+   {
+    "label": "Fall, full funding consideration (2022 handbook date; confirm)",
+    "date": "2026-12-31"
+   },
+   {
+    "label": "Fall, limited funding",
+    "date": "2027-03-01"
+   }
+  ],
+  "app_fee": null,
+  "tuition": {
+   "amount": 0,
+   "currency": "USD",
+   "per": "year",
+   "note": "PhD applicants are automatically considered for funding (GA/TA/fellowships)"
+  },
+  "total_cost": {
+   "usd": 0,
+   "low": null,
+   "high": null,
+   "length": "about 5 years",
+   "basis": "PhD applicants are automatically considered for graduate assistantships and fellowships. Funding isn't promised to every admit, so ask Prof. El Rouayheb."
+  },
+  "track": "phd",
+  "letters_status": "Not yet: Bazzi, Issa, Mohanna planned.",
+  "scholarships": [],
+  "language": "Check Rutgers' English rule for an AUB degree",
+  "gre": "Check the page",
+  "requires": {
+   "letters_note": "Check the page",
+   "english": {
+    "status": "check",
+    "note": "Not confirmed."
+   },
+   "extras": [
+    "Reach out to Prof. Salim El Rouayheb first (personal connection)",
+    "Ask whether PhD applicants can be considered for the MS"
+   ]
+  },
+  "url": "https://ece.rutgers.edu/graduate-application-deadlines",
+  "source": "official",
+  "verify": [
+   "deadline",
+   "app_fee",
+   "letters",
+   "english"
+  ],
+  "notes": "Funded PhD with a professor you have a connection to: your best PhD safety. Deadline from the 2022 ECE handbook (31 Dec for full funding); confirm on the deadlines page or with ECEGradProgram@soe.rutgers.edu.",
+  "checklist": [
+   {
+    "id": "referees",
+    "label": "Recommendation letters: check the program page",
+    "detail": "Check the page"
+   },
+   {
+    "id": "cv",
+    "label": "CV (grad-school version)",
+    "detail": ""
+   },
+   {
+    "id": "transcripts",
+    "label": "Transcripts",
+    "detail": "AUB, plus your Boston University exchange if the school wants every university attended."
+   },
+   {
+    "id": "english",
+    "label": "Check the English requirement",
+    "detail": "Not confirmed."
+   },
+   {
+    "id": "extra0",
+    "label": "Reach out to Prof. Salim El Rouayheb first (personal connection)",
+    "detail": ""
+   },
+   {
+    "id": "extra1",
+    "label": "Ask whether PhD applicants can be considered for the MS",
+    "detail": ""
+   },
+   {
+    "id": "fee",
+    "label": "Pay the application fee",
+    "detail": "Amount not confirmed: check the application."
+   },
+   {
+    "id": "submit",
+    "label": "Submit",
+    "detail": ""
+   }
+  ],
+  "checklist_source": "Built from the requirements on the official pages",
+  "app_fee_usd": null,
+  "tuition_year_usd": 0,
+  "next_deadline": "2027-03-01",
+  "status": "open"
+ },
+ {
   "id": "saclay-m1",
   "university": "Université Paris-Saclay",
   "program": "Master (M1) Mathematics & AI / Computer Science",
@@ -2765,7 +2765,7 @@
   "app_fee_usd": 0,
   "tuition_year_usd": 13920,
   "next_deadline": "2027-05-31",
-  "status": "not_open_yet"
+  "status": "open"
  },
  {
   "id": "eth-cs",

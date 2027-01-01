@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "f26c27f90db68d4020a108f38e721ebf837aee059ee6977e497aa8d4a00259d2",
+   "hash": "9d30c5708588df5e576e6c086144d334fc8564b7af6d6125408b80f8af99c02e",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
+    "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
     "Data Science Internship",
-    "Machine Learning Research Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -47,7 +47,8 @@
     "Quantitative Research Intern",
     "\"My intern experience was really good. You get the opportunity to impact a business, which is important if you’re preparing to enter the workplace. You get to do something useful and see how it gets used; I worked on a project that is still being used now.\"",
     "\"Before G-Research I’d completed internships at a few companies whilst studying Computer Science at the University of York. Since joining, I’ve progressed from an intern to a graduate to an engineer, having worked on systems and technology core to the business my entire time.\"",
-    "Students & graduates"
+    "Students & graduates",
+    "© 2027 G-Research"
    ],
    "status": "ok"
   },
@@ -95,7 +96,7 @@
    "lines": []
   },
   "https://ethz.ch/en/studies/registration-application/master/application/how-to-apply/application-schedule.html": {
-   "hash": "a85b5e94a59e2a174d34f02deadd268394fadaf6626d9fc5cc4e203a740ca80b",
+   "hash": "078f9ee0aa69f62dac1d6cea59a4b5bd1035d9157df2ced247c3741eed2fd4aa",
    "lines": [
     "Application Dates Autumn Semester 2027 | ETH Zurich",
     "Application Dates Autumn Semester 2027",
@@ -104,7 +105,8 @@
     "Swiss Bachelor's degrees: 1 April – 30 April 2027",
     "Please note: students who have obtained their Master's degree or PhD at a Swiss university but hold an undergraduate degree from a university outside Switzerland must apply in November.",
     "** Friday, 30 April 2027 11:59AM Central European Summer Time (CEST)",
-    "You need to submit your complete application including all required documents by the given deadline."
+    "You need to submit your complete application including all required documents by the given deadline.",
+    "© 2027 Eidgenössische"
    ],
    "status": "ok"
   },
@@ -129,7 +131,7 @@
    "status": "ok"
   },
   "https://programmes.polytechnique.edu/en/master/admissions-msct/application-deadlines-procedure": {
-   "hash": "7ae878eb9c4b48b336340fa380cb0ccc6e33c49f02fa632bee0ce20f6a631e36",
+   "hash": "59517c912ec28e703034964df17fab484cb3c352719a1e5460ffc61b5ae56d21",
    "lines": [
     "Admissions MSc&T Application Deadlines & Procedure",
     "Application Deadlines & Procedure",
@@ -144,7 +146,8 @@
     "ROUND 4 March 8 to April 13, 2027 at noon (CET) Early May, 2027 Late May 2027 Early June, 2027",
     "For the MSc&T Data Science and AI for Business and MSc&T Double Degree Data & Finance (in partnership with HEC Paris), applications are handled exclusively by HEC Paris. Please submit your application via the HEC Paris website, where you will also find the application timeline and deadlines.",
     "When the applications website is open, you can initiate your application at any time. However, you will only be able to finalize it within the above deadlines. Please note that only students who apply in the first and second rounds of admissions can apply for a scholarship.",
-    "If you wish to pay the application fee via a bank transfer, it has to be processed by the bank several days before the admission deadline . If the bank transfer is made by a third party (family member, company, etc.) please make sure to inform the Admissions team by sending an email to the Admissions officer."
+    "If you wish to pay the application fee via a bank transfer, it has to be processed by the bank several days before the admission deadline . If the bank transfer is made by a third party (family member, company, etc.) please make sure to inform the Admissions team by sending an email to the Admissions officer.",
+    "Copyright All Right Reserved 2027 - Ecole Polytechnique © - Conception : www.emyl-design.com"
    ],
    "status": "ok"
   },
@@ -227,8 +230,10 @@
    "status": "blocked"
   },
   "https://inf.ethz.ch/studies/summer-research-fellowship.html": {
-   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "lines": [],
+   "hash": "27ce0c959cf64a755cc362a33f773c4197cff2ba61e8e74905e3ac1fe6a3ab07",
+   "lines": [
+    "© 2027 Eidgenössische"
+   ],
    "status": "ok"
   },
   "https://ista.ac.at/en/education/isternship/": {
@@ -301,7 +306,7 @@
    "status": "ok"
   },
   "https://www.master-ediss.eu/": {
-   "hash": "dd4bc9b83be4a67ae806f17b42c9479a60dcad9b52c5037c4923e497b54c5684",
+   "hash": "6405ae39136818f6e3f9c138120da73f98a57b0fd4bed3ad082aa68350c24e17",
    "lines": [
     "Application process",
     "The next generation of applications will be the result of multiple worlds colliding: when application development meets artificial intelligence, the Internet of Things and big data analytics, intelligent systems are the outcome. The future of software is being driven by...",
@@ -311,6 +316,7 @@
     "The EDISS consortium invites talented researchers to collaborate on competitive applications for the EU Marie...",
     "The EDISS Programme Office is organising a Q&A live webinar on the upcoming application period...",
     "Upcoming application rounds – EDISS Intake 7",
+    "Copyright © 2027 EDISS . All rights reserved.",
     "We will arrange Q&A Webinars about the 7th application period and review process in autumn 2027. Complete this form to receive a notification when the webinar dates are set: EDISS – 7th Intake Webinars – Fall 2026 – Fill in form"
    ],
    "status": "ok"
@@ -357,5 +363,5 @@
    "status": "ok"
   }
  },
- "last_digest": "2026-12-31"
+ "last_digest": "2027-01-01"
 }
