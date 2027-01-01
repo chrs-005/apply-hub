@@ -20,16 +20,16 @@
    "status": "blocked"
   },
   "https://www.gresearch.com/join-us/": {
-   "hash": "9d30c5708588df5e576e6c086144d334fc8564b7af6d6125408b80f8af99c02e",
+   "hash": "075d42954be4f3f64415c8596635516a2913dbff4d840ad0ed22af0200af42fa",
    "lines": [
     "Students & graduates",
     "Engineering internships",
     "Internships",
     "Infrastructure Software Engineering Internship",
+    "Data Science Internship",
     "Machine Learning Research Internship",
     "Natural Language Processing Internship",
     "Quant Research Internship",
-    "Data Science Internship",
     "Architecture and Innovation Software Engineering Internship",
     "Machine Learning Engineer Internship",
     "Software Engineering Internship",
@@ -53,10 +53,8 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
-   "lines": [
-    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
-   ],
+   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": [],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -91,7 +89,7 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "ok",
+   "status": "blocked",
    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "lines": []
   },
@@ -282,9 +280,10 @@
    "status": "ok"
   },
   "https://www.cs.princeton.edu/node/38": {
-   "hash": "5ef83cda892f79407871d2d51b7fe31379cadeb01e6fa0a4a67c591c32e13dfe",
+   "hash": "e157da50b11d1c6288470347a2e69aed6ceb97e5d3676d845833fa0b10e896c5",
    "lines": [
-    "In light of uncertainty regarding the resources available to support masters students, the computer science department will not accept applications to the master's degree program for Fall 2027 admission. We hope that prospective students revisit our program in the future."
+    "In light of uncertainty regarding the resources available to support masters students, the computer science department will not accept applications to the master's degree program for Fall 2027 admission. We hope that prospective students revisit our program in the future.",
+    "© 2027 The Trustees of Princeton University |"
    ],
    "status": "ok"
   },

@@ -3,7 +3,7 @@
   "name": "Citadel – student internships",
   "kind": "company",
   "url": "https://www.citadel.com/careers/open-opportunities/students/internships/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "blocked",
   "detail": "HTTP 403: check manually"
@@ -12,30 +12,29 @@
   "name": "G-Research – students",
   "kind": "company",
   "url": "https://www.gresearch.com/join-us/",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": "2027-01-01T17:21+00:00",
   "status": "ok",
   "detail": "27 matching lines",
-  "snippet": "Students & graduates | Engineering internships | Internships | Infrastructure Software Engineering Internship | Machine Learning Research Internship | Natural Language Processing Internship",
-  "changes": [
-   "© 2027 G-Research"
-  ]
+  "snippet": "Students & graduates | Engineering internships | Internships | Infrastructure Software Engineering Internship | Data Science Internship | Machine Learning Research Internship",
+  "changes": []
  },
  {
   "name": "Qube RT – careers",
   "kind": "company",
   "url": "https://www.qube-rt.com/careers/",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": null,
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": "2027-01-01T17:21+00:00",
   "status": "ok",
-  "detail": "1 matching lines",
-  "snippet": "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
+  "detail": "0 matching lines",
+  "snippet": "",
+  "changes": []
  },
  {
   "name": "SIG – campus programs",
   "kind": "company",
   "url": "https://careers.sig.com/campus-programs",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "error",
   "detail": "ConnectTimeout"
@@ -44,7 +43,7 @@
   "name": "Apple – internships UK",
   "kind": "company",
   "url": "https://jobs.apple.com/en-gb/search?team=internships-STDNT-INTRN&location=united-kingdom-GBR",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "20 matching lines",
@@ -54,30 +53,26 @@
   "name": "Maven Securities – careers",
   "kind": "company",
   "url": "https://www.mavensecurities.com/careers/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
-  "status": "ok",
-  "detail": "0 matching lines",
-  "snippet": ""
+  "status": "blocked",
+  "detail": "HTTP 403: check manually"
  },
  {
   "name": "ETH – application dates",
   "kind": "grad",
   "url": "https://ethz.ch/en/studies/registration-application/master/application/how-to-apply/application-schedule.html",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": null,
   "status": "ok",
   "detail": "9 matching lines",
-  "snippet": "Application Dates Autumn Semester 2027 | ETH Zurich | Application Dates Autumn Semester 2027 | International Bachelor's degrees: 1 - 30 November 2026 | * Monday, 30 November 2026 11:59AM Central European Time (CET) | Swiss Bachelor's degrees: 1 April – 30 April 2027 | Please note: students who have obtained their Master's degree or PhD at a Swiss university but hold an undergraduate degree from a university outside Switzerland must apply in November.",
-  "changes": [
-   "© 2027 Eidgenössische"
-  ]
+  "snippet": "Application Dates Autumn Semester 2027 | ETH Zurich | Application Dates Autumn Semester 2027 | International Bachelor's degrees: 1 - 30 November 2026 | * Monday, 30 November 2026 11:59AM Central European Time (CET) | Swiss Bachelor's degrees: 1 April – 30 April 2027 | Please note: students who have obtained their Master's degree or PhD at a Swiss university but hold an undergraduate degree from a university outside Switzerland must apply in November."
  },
  {
   "name": "EPFL – master how to apply",
   "kind": "grad",
   "url": "https://www.epfl.ch/education/master/how-to-apply/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "14 matching lines",
@@ -87,20 +82,17 @@
   "name": "Polytechnique MSc&T – deadlines",
   "kind": "grad",
   "url": "https://programmes.polytechnique.edu/en/master/admissions-msct/application-deadlines-procedure",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": null,
   "status": "ok",
   "detail": "15 matching lines",
-  "snippet": "Admissions MSc&T Application Deadlines & Procedure | Application Deadlines & Procedure | Application Deadlines & Procedure | APPLICATIONS for the 2027 intake will open on September 16th, 2026 | Application Deadlines | As seen below, this year we have four application rounds:",
-  "changes": [
-   "Copyright All Right Reserved 2027 - Ecole Polytechnique © - Conception : www.emyl-design.com"
-  ]
+  "snippet": "Admissions MSc&T Application Deadlines & Procedure | Application Deadlines & Procedure | Application Deadlines & Procedure | APPLICATIONS for the 2027 intake will open on September 16th, 2026 | Application Deadlines | As seen below, this year we have four application rounds:"
  },
  {
   "name": "Cambridge – MPhil ACS",
   "kind": "grad",
   "url": "https://www.cst.cam.ac.uk/admissions/acs",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "32 matching lines",
@@ -110,7 +102,7 @@
   "name": "KAUST – admission timeline",
   "kind": "grad",
   "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "17 matching lines",
@@ -120,7 +112,7 @@
   "name": "MBZUAI – admission process",
   "kind": "grad",
   "url": "https://mbzuai.ac.ae/study/admission-process",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "blocked",
   "detail": "HTTP 403: check manually"
@@ -129,7 +121,7 @@
   "name": "UZH/ETH – MSc Quantitative Finance",
   "kind": "grad",
   "url": "https://www.msfinance.uzh.ch/en/admission/applicationinformation.html",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "error",
   "detail": "ConnectTimeout"
@@ -138,7 +130,7 @@
   "name": "Oxford – MSc Mathematical Sciences",
   "kind": "grad",
   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-sciences",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "blocked",
   "detail": "HTTP 403: check manually"
@@ -147,17 +139,20 @@
   "name": "Princeton CS - master's (closed for Fall 2027)",
   "kind": "grad",
   "url": "https://www.cs.princeton.edu/node/38",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": null,
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": "2027-01-01T17:21+00:00",
   "status": "ok",
-  "detail": "1 matching lines",
-  "snippet": "In light of uncertainty regarding the resources available to support masters students, the computer science department will not accept applications to the master's degree program for Fall 2027 admission. We hope that prospective students revisit our program in the future."
+  "detail": "2 matching lines",
+  "snippet": "In light of uncertainty regarding the resources available to support masters students, the computer science department will not accept applications to the master's degree program for Fall 2027 admission. We hope that prospective students revisit our program in the future. | © 2027 The Trustees of Princeton University |",
+  "changes": [
+   "© 2027 The Trustees of Princeton University |"
+  ]
  },
  {
   "name": "Google DeepMind - AI master's scholarships",
   "kind": "grad",
   "url": "https://deepmind.google/scholarships/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "11 matching lines",
@@ -167,20 +162,17 @@
   "name": "Erasmus Mundus - EDISS",
   "kind": "grad",
   "url": "https://www.master-ediss.eu/",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": null,
   "status": "ok",
   "detail": "10 matching lines",
-  "snippet": "Application process | The next generation of applications will be the result of multiple worlds colliding: when application development meets artificial intelligence, the Internet of Things and big data analytics, intelligent systems are the outcome. The future of software is being driven by... | The EDISS Programme Office organises two live Q&A webinars during the upcoming application period. During... | Upcoming application rounds – EDISS Intake 7 | The application rounds for our 7th INTAKE (a",
-  "changes": [
-   "Copyright © 2027 EDISS . All rights reserved."
-  ]
+  "snippet": "Application process | The next generation of applications will be the result of multiple worlds colliding: when application development meets artificial intelligence, the Internet of Things and big data analytics, intelligent systems are the outcome. The future of software is being driven by... | The EDISS Programme Office organises two live Q&A webinars during the upcoming application period. During... | Upcoming application rounds – EDISS Intake 7 | The application rounds for our 7th INTAKE (a"
  },
  {
   "name": "Erasmus Mundus - DEAI",
   "kind": "grad",
   "url": "https://deai.ulb.be/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "9 matching lines",
@@ -190,7 +182,7 @@
   "name": "UBC CS - graduate applications",
   "kind": "grad",
   "url": "https://www.cs.ubc.ca/students/grad/prospective/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "6 matching lines",
@@ -200,7 +192,7 @@
   "name": "Vector Scholarship in AI",
   "kind": "grad",
   "url": "https://vectorinstitute.ai/programs-courses/scholarships/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "blocked",
   "detail": "HTTP 403: check manually"
@@ -209,7 +201,7 @@
   "name": "EPFL IC - Research Scholars",
   "kind": "grad",
   "url": "https://www.epfl.ch/schools/ic/education/master/research-scholars/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "3 matching lines",
@@ -219,20 +211,17 @@
   "name": "ETH CS – Summer Research Fellowship",
   "kind": "research",
   "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-  "last_checked": "2027-01-01T06:48+00:00",
-  "last_changed": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
+  "last_changed": null,
   "status": "ok",
   "detail": "1 matching lines",
-  "snippet": "© 2027 Eidgenössische",
-  "changes": [
-   "© 2027 Eidgenössische"
-  ]
+  "snippet": "© 2027 Eidgenössische"
  },
  {
   "name": "ISTA – ISTernship",
   "kind": "research",
   "url": "https://ista.ac.at/en/education/isternship/",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "error",
   "detail": "HTTP 404"
@@ -241,7 +230,7 @@
   "name": "CERN – Summer Student Programme",
   "kind": "research",
   "url": "https://careers.cern/summer",
-  "last_checked": "2027-01-01T06:48+00:00",
+  "last_checked": "2027-01-01T17:21+00:00",
   "last_changed": null,
   "status": "ok",
   "detail": "36 matching lines",
