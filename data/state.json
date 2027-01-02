@@ -53,10 +53,8 @@
    "status": "ok"
   },
   "https://www.qube-rt.com/careers/": {
-   "hash": "09010f5c2b736678e9f9f6fb74bd28613a4819841847ff19086763732b8e3cf1",
-   "lines": [
-    "Any specific enquiries related to campus, internships and graduate programmes, please contact campus@qube-rt.com ."
-   ],
+   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "lines": [],
    "status": "ok"
   },
   "https://careers.sig.com/campus-programs": {
@@ -91,7 +89,7 @@
    "status": "ok"
   },
   "https://www.mavensecurities.com/careers/": {
-   "status": "ok",
+   "status": "blocked",
    "hash": "673f651c1addc8431df3a9426d20e4deb49c2e106a7b5abfdae45a5d3e7b5eb5",
    "lines": [
     "Copyright Maven Securities 2027"
